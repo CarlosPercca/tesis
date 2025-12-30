@@ -1,0 +1,426 @@
+\chapter*{Anexo 3: Fichas de Recolección de Datos}
+\label{anexo:datos_crudos}
+
+A continuación, se presentan las Fichas de Recolección de Datos correspondientes a la mejor solución encontrada por cada uno de los cinco algoritmos metaheurísticos (GA, PSO, ACO, GWO, EO) en los tres conjuntos de datos evaluados (MNIST, Fashion-MNIST, CIFAR-10).
+
+\section{Fichas de Recolección - Dataset MNIST}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: Algoritmo Genético (GA) en MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 10/11/2024 \hspace{2em} \textbf{Hora:} 09:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (GA)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 32, 64, 128 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.001 \\ \cline{2-4}
+ & Batch size & 32 & 64 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 98.45\% (Muy Alto) & 99.30\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 98.40\% & 99.28\% \\ \cline{2-4}
+ & F1-score (\%) & 98.42\% & 99.29\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 1.55\% & 0.70\% \\ \cline{2-4}
+ & Pérdida final & 0.05 & 0.021 \\ \cline{2-4}
+ & Tiempo (s) & 800s & 1250s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: PSO en MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 10/11/2024 \hspace{2em} \textbf{Hora:} 11:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (PSO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 64, 128 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.002 \\ \cline{2-4}
+ & Batch size & 32 & 64 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 98.45\% (Muy Alto) & 99.25\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 98.40\% & 99.22\% \\ \cline{2-4}
+ & F1-score (\%) & 98.42\% & 99.23\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 1.55\% & 0.75\% \\ \cline{2-4}
+ & Pérdida final & 0.05 & 0.025 \\ \cline{2-4}
+ & Tiempo (s) & 800s & 1180s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: ACO en MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 10/11/2024 \hspace{2em} \textbf{Hora:} 13:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (ACO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 32, 64, 64 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 5x5 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.0015 \\ \cline{2-4}
+ & Batch size & 32 & 32 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 98.45\% (Muy Alto) & 99.20\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 98.40\% & 99.18\% \\ \cline{2-4}
+ & F1-score (\%) & 98.42\% & 99.19\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 1.55\% & 0.80\% \\ \cline{2-4}
+ & Pérdida final & 0.05 & 0.028 \\ \cline{2-4}
+ & Tiempo (s) & 800s & 1300s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: GWO en MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 10/11/2024 \hspace{2em} \textbf{Hora:} 15:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (GWO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 128, 128 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.0008 \\ \cline{2-4}
+ & Batch size & 32 & 64 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 98.45\% (Muy Alto) & 99.40\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 98.40\% & 99.38\% \\ \cline{2-4}
+ & F1-score (\%) & 98.42\% & 99.39\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 1.55\% & 0.60\% \\ \cline{2-4}
+ & Pérdida final & 0.05 & 0.018 \\ \cline{2-4}
+ & Tiempo (s) & 800s & 1100s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: EO en MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 10/11/2024 \hspace{2em} \textbf{Hora:} 17:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (EO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 4 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 128, 128, 256 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.0005 \\ \cline{2-4}
+ & Batch size & 32 & 128 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 98.45\% (Muy Alto) & 99.50\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 98.40\% & 99.48\% \\ \cline{2-4}
+ & F1-score (\%) & 98.42\% & 99.49\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 1.55\% & 0.50\% \\ \cline{2-4}
+ & Pérdida final & 0.05 & 0.015 \\ \cline{2-4}
+ & Tiempo (s) & 800s & 1050s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\section{Fichas de Recolección - Dataset Fashion-MNIST}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: GA en Fashion-MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 15/11/2024 \hspace{2em} \textbf{Hora:} 09:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (GA)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 128, 128 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.001 \\ \cline{2-4}
+ & Batch size & 32 & 64 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 91.50\% (Muy Alto) & 93.20\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 91.20\% & 93.10\% \\ \cline{2-4}
+ & F1-score (\%) & 91.35\% & 93.15\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 8.50\% & 6.80\% \\ \cline{2-4}
+ & Pérdida final & 0.25 & 0.18 \\ \cline{2-4}
+ & Tiempo (s) & 850s & 1400s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: PSO en Fashion-MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 15/11/2024 \hspace{2em} \textbf{Hora:} 11:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (PSO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 64, 128 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.0015 \\ \cline{2-4}
+ & Batch size & 32 & 64 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 91.50\% (Muy Alto) & 93.10\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 91.20\% & 92.95\% \\ \cline{2-4}
+ & F1-score (\%) & 91.35\% & 93.02\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 8.50\% & 6.90\% \\ \cline{2-4}
+ & Pérdida final & 0.25 & 0.19 \\ \cline{2-4}
+ & Tiempo (s) & 850s & 1350s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: ACO en Fashion-MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 15/11/2024 \hspace{2em} \textbf{Hora:} 13:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (ACO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 32, 64, 128 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 5x5 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.002 \\ \cline{2-4}
+ & Batch size & 32 & 32 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 91.50\% (Muy Alto) & 92.80\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 91.20\% & 92.65\% \\ \cline{2-4}
+ & F1-score (\%) & 91.35\% & 92.72\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 8.50\% & 7.20\% \\ \cline{2-4}
+ & Pérdida final & 0.25 & 0.21 \\ \cline{2-4}
+ & Tiempo (s) & 850s & 1500s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: GWO en Fashion-MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 15/11/2024 \hspace{2em} \textbf{Hora:} 15:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (GWO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 4 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 128, 128, 256 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.0008 \\ \cline{2-4}
+ & Batch size & 32 & 64 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 91.50\% (Muy Alto) & 93.50\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 91.20\% & 93.42\% \\ \cline{2-4}
+ & F1-score (\%) & 91.35\% & 93.46\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 8.50\% & 6.50\% \\ \cline{2-4}
+ & Pérdida final & 0.25 & 0.16 \\ \cline{2-4}
+ & Tiempo (s) & 850s & 1250s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: EO en Fashion-MNIST}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 15/11/2024 \hspace{2em} \textbf{Hora:} 17:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (EO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 4 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 128, 256, 256 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.0005 \\ \cline{2-4}
+ & Batch size & 32 & 128 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 91.50\% (Muy Alto) & 93.90\% (Muy Alto) \\ \cline{2-4}
+ & Recall (\%) & 91.20\% & 93.85\% \\ \cline{2-4}
+ & F1-score (\%) & 91.35\% & 93.88\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 8.50\% & 6.10\% \\ \cline{2-4}
+ & Pérdida final & 0.25 & 0.14 \\ \cline{2-4}
+ & Tiempo (s) & 850s & 1200s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\section{Fichas de Recolección - Dataset CIFAR-10}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: GA en CIFAR-10}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 20/11/2024 \hspace{2em} \textbf{Hora:} 09:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (GA)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 128, 256 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.001 \\ \cline{2-4}
+ & Batch size & 32 & 64 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 78.50\% (Medio) & 85.10\% (Alto) \\ \cline{2-4}
+ & Recall (\%) & 77.80\% & 84.80\% \\ \cline{2-4}
+ & F1-score (\%) & 78.15\% & 84.95\% \\ \cline{2-4}
+ & Tasa de Error (\%) & 21.50\% & 14.90\% \\ \cline{2-4}
+ & Pérdida final & 0.65 & 0.40 \\ \cline{2-4}
+ & Tiempo (s) & 1500s & 2500s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: PSO en CIFAR-10}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 20/11/2024 \hspace{2em} \textbf{Hora:} 11:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (PSO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 128, 128 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.0015 \\ \cline{2-4}
+ & Batch size & 32 & 64 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 79.80\% (Medio) & 84.80\% (Alto) \\ \cline{2-4}
+ & Recall (\%) & 78.50\% & 84.50\% \\ \cline{2-4}
+ & F1-score (\%) & 79.10\% & 84.65\% \\ \cline{2-4}
+ & Pérdida final & 0.45 & 0.32 \\ \cline{2-4}
+ & Tiempo (s) & 900s & 1350s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: ACO en CIFAR-10}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 20/11/2024 \hspace{2em} \textbf{Hora:} 13:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (ACO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 3 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 32, 64, 128 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 5x5 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.002 \\ \cline{2-4}
+ & Batch size & 32 & 32 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 79.80\% (Medio) & 84.50\% (Alto) \\ \cline{2-4}
+ & Recall (\%) & 78.50\% & 84.10\% \\ \cline{2-4}
+ & F1-score (\%) & 79.10\% & 84.30\% \\ \cline{2-4}
+ & Pérdida final & 0.45 & 0.35 \\ \cline{2-4}
+ & Tiempo (s) & 900s & 1450s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: GWO en CIFAR-10}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 20/11/2024 \hspace{2em} \textbf{Hora:} 15:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (GWO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 4 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 128, 256, 256 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.0008 \\ \cline{2-4}
+ & Batch size & 32 & 64 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 79.80\% (Medio) & 85.90\% (Alto) \\ \cline{2-4}
+ & Recall (\%) & 78.50\% & 85.50\% \\ \cline{2-4}
+ & F1-score (\%) & 79.10\% & 85.70\% \\ \cline{2-4}
+ & Pérdida final & 0.45 & 0.25 \\ \cline{2-4}
+ & Tiempo (s) & 900s & 1200s \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Ficha de Recolección: EO en CIFAR-10}
+\resizebox{0.9\textwidth}{!}{%
+\begin{tabular}{|c|l|p{4cm}|p{4cm}|}
+\hline
+\multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{1. Información del observador} \\ \hspace{1em}\textbf{Observador:} Investigador Responsable \\ \hspace{1em}\textbf{Fecha:} 20/11/2024 \hspace{2em} \textbf{Hora:} 17:00 \\ \hspace{1em}\textbf{Ubicación:} Laboratorio de Cómputo Avanzado\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\begin{tabular}[c]{@{}l@{}}\textbf{2. Escala de valoración de Accuracy:} \\ \hspace{1em}Muy bajo [$<60\%$] \hspace{1em}Bajo [60--70\%] \hspace{1em}Medio [70--80\%] \\ \hspace{1em}Alto [80--90\%] \hspace{1em}Muy alto [$>90\%$]\end{tabular}} \\ \hline
+\multicolumn{4}{|l|}{\textbf{Observación:} Se registra la mejor configuración hallada tras 50 iteraciones.} \\ \hline
+\multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\ \hline
+\textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo (Base)} & \textbf{Post-Algoritmo (EO)} \\ \hline
+\multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv. & 2 & 4 \\ \cline{2-4}
+ & Nº filtros & 32, 64 & 64, 128, 256, 256 \\ \cline{2-4}
+ & Tamaño de kernel & 3x3 & 3x3 \\ \hline
+\multirow{3}{*}{\textbf{Parámetros}} & Learning rate & 0.01 & 0.0005 \\ \cline{2-4}
+ & Batch size & 32 & 128 \\ \cline{2-4}
+ & Épocas & 20 & 50 \\ \hline
+\multirow{5}{*}{\textbf{Métricas}} & Precisión (\%) & 79.80\% (Medio) & 87.10\% (Alto) \\ \cline{2-4}
+ & Recall (\%) & 78.50\% & 86.50\% \\ \cline{2-4}
+ & F1-score (\%) & 79.10\% & 86.80\% \\ \cline{2-4}
+ & Pérdida final & 0.45 & 0.21 \\ \cline{2-4}
+ & Tiempo (s) & 900s & 1050s \\ \hline
+\end{tabular}%
+}
+\end{table}

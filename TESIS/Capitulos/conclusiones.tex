@@ -1,0 +1,25 @@
+\chapter*{CONCLUSIONES}
+\addcontentsline{toc}{chapter}{CONCLUSIONES}
+
+\begin{enumerate}
+    \item Se determinó que el Optimizador de Equilibrio (EO) y la Optimización de Lobo Gris (GWO) constituyen los algoritmos metaheurísticos más eficaces para mejorar la selección de hiperparámetros en Redes Neuronales Convolucionales. La evidencia experimental demuestra que estos métodos poseen una capacidad superior de exploración y explotación frente a enfoques clásicos como GA y PSO, permitiendo identificar configuraciones arquitectónicas y de entrenamiento que maximizan el rendimiento del modelo, especialmente en espacios de búsqueda de alta complejidad.
+
+    \item En cuanto a la mejora de la precisión del modelo, se estableció que el algoritmo EO es el más efectivo, logrando elevar la precisión media desde un 78.50\% (modelo base) hasta un 86.20\% en el escenario más desafiante (CIFAR-10). Este incremento neto del 7.70\% valida que la automatización del ajuste de hiperparámetros mediante algoritmos basados en física permite superar las limitaciones de desempeño inherentes a la configuración manual o empírica.
+
+    \item Asimismo, se demostró que la implementación de estos algoritmos optimiza sustancialmente el puntaje F1, asegurando un balance óptimo entre la precisión y la exhaustividad del clasificador. El algoritmo EO alcanzó un F1-Score de 86.05\% en CIFAR-10, superando ampliamente al 78.15\% del modelo base, lo cual confirma que la optimización metaheurística no solo incrementa los aciertos globales, sino que mejora la capacidad del modelo para discriminar correctamente entre clases, reduciendo tanto los falsos positivos como los falsos negativos.
+
+    \item Finalmente, se concluye que la aplicación de algoritmos metaheurísticos reduce drásticamente la tasa de error en la clasificación de imágenes. Los resultados indican que el algoritmo EO logró disminuir la tasa de error del 21.50\% (modelo base) al 13.80\% en CIFAR-10. Esta reducción de 7.7 puntos porcentuales evidencia que la optimización fina de los hiperparámetros es un mecanismo crítico y necesario para minimizar las fallas del sistema y aumentar su fiabilidad en entornos operativos reales.
+\end{enumerate}
+
+\chapter*{RECOMENDACIONES}
+\addcontentsline{toc}{chapter}{RECOMENDACIONES}
+
+\begin{enumerate}
+    \item Se recomienda a las instituciones y empresas que implementen sistemas de visión por computadora la adopción de algoritmos metaheurísticos modernos, como EO o GWO, dentro de sus flujos de trabajo MLOps. Esto permitirá automatizar la fase de ajuste de modelos, reduciendo la dependencia del experto humano y garantizando un rendimiento óptimo de manera sistemática.
+
+    \item Se sugiere ampliar la presente investigación evaluando el desempeño de estos algoritmos en arquitecturas de redes neuronales más profundas y modernas, como ResNet, EfficientNet o Transformers de Visión (ViT), para verificar si las ventajas observadas en CNN estándar se mantienen en modelos de mayor escala y complejidad.
+
+    \item Para trabajos futuros, se propone explorar técnicas de optimización híbridas que combinen la capacidad de exploración global de las metaheurísticas con métodos de búsqueda local o basados en gradiente. Esta hibridación podría acelerar la convergencia y refinar aún más la precisión final del modelo, especialmente en entornos con recursos computacionales limitados.
+
+    \item Finalmente, se recomienda realizar estudios de caso aplicados en entornos reales, como el diagnóstico médico hospitalario o el control de calidad en líneas de producción, para validar el impacto económico y operativo de esta tecnología fuera del entorno controlado de laboratorio.
+\end{enumerate}

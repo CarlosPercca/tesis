@@ -1,0 +1,88 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {chapter}{\numberline {1}DATOS GENERALES}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1.}Título del Trabajo de Investigación}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2.}Nivel de la investigación}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3.}Línea de investigación}{1}{section.1.3}%
+\contentsline {section}{\numberline {1.4.}Autor}{1}{section.1.4}%
+\contentsline {section}{\numberline {1.5.}Asesor}{1}{section.1.5}%
+\contentsline {section}{\numberline {1.6.}Lugar donde se realiza la investigación}{1}{section.1.6}%
+\contentsline {section}{\numberline {1.7.}Fecha de inicio y culminación de la investigación}{1}{section.1.7}%
+\contentsline {chapter}{\numberline {2}PLANTEAMIENTO DEL PROBLEMA}{2}{chapter.2}%
+\contentsline {section}{\numberline {2.1.}Antecedentes}{2}{section.2.1}%
+\contentsline {section}{\numberline {2.2.}Descripción y formulación del problema}{3}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1.}Problema general}{3}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2.}Problemas específicos}{3}{subsection.2.2.2}%
+\contentsline {section}{\numberline {2.3.}Objetivos}{3}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1.}Objetivo general}{3}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2.}Objetivos específicos}{3}{subsection.2.3.2}%
+\contentsline {section}{\numberline {2.4.}Justificación e importancia de la investigación}{4}{section.2.4}%
+\contentsline {section}{\numberline {2.5.}Limitaciones y viabilidad}{5}{section.2.5}%
+\contentsline {section}{\numberline {2.6.}Hipótesis}{6}{section.2.6}%
+\contentsline {section}{\numberline {2.7.}Variables}{7}{section.2.7}%
+\contentsline {subsection}{\numberline {2.7.1.}Definición conceptual y operacional de las variables}{7}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {2.7.2.}Operacionalización de las variables}{8}{subsection.2.7.2}%
+\contentsline {chapter}{\numberline {3}MARCO TEÓRICO}{9}{chapter.3}%
+\contentsline {section}{\numberline {3.1.}Antecedentes del trabajo de investigación}{9}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1.}Antecedentes internacionales}{9}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2.}Antecedentes nacionales}{11}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3.}Antecedentes locales}{13}{subsection.3.1.3}%
+\contentsline {section}{\numberline {3.2.}Bases teóricas sobre el trabajo de investigación}{13}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1.}Redes Neuronales Convolucionales (CNNs)}{13}{subsection.3.2.1}%
+\contentsline {subsubsection}{Optimización de Hiperparámetros}{15}{figure.caption.3}%
+\contentsline {subsubsection}{Optimización de problemas y la metaheuristica}{17}{figure.caption.3}%
+\contentsline {subsubsection}{Genetic Algorithm (GA)}{20}{figure.caption.4}%
+\contentsline {section}{\numberline {3.3.}Algoritmo Genético (GA)}{20}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1.}Optimización por Enjambre de Partículas (PSO)}{21}{subsection.3.3.1}%
+\contentsline {subsubsection}{Ant Colony Optimization (ACO)}{23}{figure.caption.5}%
+\contentsline {subsubsection}{Gray Wolf Optimizer (GWO)}{23}{figure.caption.5}%
+\contentsline {subsubsection}{Equilibrium Optimizer (EO)}{25}{equation.3.3.8}%
+\contentsline {subsubsection}{Inspiración}{26}{equation.3.3.8}%
+\contentsline {subsubsection}{Pool de Equilibrio y Candidatos ($C_{eq}$)}{26}{equation.3.3.12}%
+\contentsline {subsubsection}{Término Exponencial ($F$)}{27}{equation.3.3.13}%
+\contentsline {subsubsection}{Tasa de Generación ($G$)}{27}{equation.3.3.15}%
+\contentsline {subsubsection}{Regla de Actualización}{27}{equation.3.3.18}%
+\contentsline {subsubsection}{Mecanismo de Memoria}{28}{equation.3.3.19}%
+\contentsline {subsubsection}{Pseudocódigo}{28}{equation.3.3.19}%
+\contentsline {subsubsection}{Aplicación de Metaheurísticas en la Optimización de CNN}{29}{equation.3.3.19}%
+\contentsline {section}{\numberline {3.4.}Definición de términos}{29}{section.3.4}%
+\contentsline {chapter}{\numberline {4}MARCO METODOLÓGICO}{32}{chapter.4}%
+\contentsline {section}{\numberline {4.1.}Tipo y nivel de la investigación}{32}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1.}Tipo de investigación}{32}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2.}Nivel de investigación}{32}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2.}Diseño de la investigación}{33}{section.4.2}%
+\contentsline {section}{\numberline {4.3.}Población y muestra}{34}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1.}Población}{34}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2.}Muestra}{34}{subsection.4.3.2}%
+\contentsline {section}{\numberline {4.4.}Técnicas e instrumentos de recolección de datos}{35}{section.4.4}%
+\contentsline {section}{\numberline {4.5.}Técnicas para el procesamiento y análisis de datos}{35}{section.4.5}%
+\contentsline {chapter}{\numberline {5}RESULTADOS}{36}{chapter.5}%
+\contentsline {section}{\numberline {5.1.}Descripción de las pruebas experimentales}{36}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1.}Entorno de Hardware y Software}{36}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2.}Configuración de los Experimentos}{36}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2.}Presentación y análisis de los resultados}{37}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1.}Resultados Experimentales en MNIST}{37}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2.}Resultados Experimentales en Fashion-MNIST}{37}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3.}Resultados Experimentales en CIFAR-10}{38}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {5.2.4.}Análisis de Convergencia}{39}{subsection.5.2.4}%
+\contentsline {subsection}{\numberline {5.2.5.}Aplicación del Instrumento de Recolección de Datos}{40}{subsection.5.2.5}%
+\contentsline {section}{\numberline {5.3.}Contrastación de hipótesis}{40}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1.}Prueba de Normalidad}{40}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2.}Prueba de Friedman (Comparación Múltiple)}{41}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3.}Prueba Post-hoc de Nemenyi}{41}{subsection.5.3.3}%
+\contentsline {subsection}{\numberline {5.3.4.}Veredicto Formal de la Hipótesis General}{41}{subsection.5.3.4}%
+\contentsline {chapter}{\numberline {6}DISCUSIÓN}{43}{chapter.6}%
+\contentsline {section}{\numberline {6.1.}Pruebas de validación del modelo experimental}{43}{section.6.1}%
+\contentsline {section}{\numberline {6.2.}Aplicación de la tecnología encontrada}{43}{section.6.2}%
+\contentsline {section}{\numberline {6.3.}Contraste con trabajos de investigación similares}{44}{section.6.3}%
+\contentsline {chapter}{CONCLUSIONES}{46}{chapter*.14}%
+\contentsline {chapter}{RECOMENDACIONES}{47}{chapter*.15}%
+\contentsline {chapter}{REFERENCIAS BIBLIOGRÁFICAS}{53}{chapter*.17}%
+\contentsline {chapter}{ANEXOS}{54}{section*.18}%
+\contentsline {section}{\numberline {.1.}Fichas de Recolección - Dataset MNIST}{58}{section.Alph0.1}%
+\contentsline {section}{\numberline {.2.}Fichas de Recolección - Dataset Fashion-MNIST}{63}{section.Alph0.2}%
+\contentsline {section}{\numberline {.3.}Fichas de Recolección - Dataset CIFAR-10}{68}{section.Alph0.3}%
+\contentsline {section}{\numberline {.4.}Validación Estadística Multimétrica}{73}{section.Alph0.4}%
+\contentsline {section}{\numberline {.5.}Salida de Ejecución (Output)}{75}{section.Alph0.5}%
+\contentsline {section}{\numberline {.6.}Curvas de Aprendizaje (CIFAR-10)}{77}{section.Alph0.6}%
+\contentsline {section}{\numberline {.7.}Matriz de Confusión - Algoritmo EO en CIFAR-10}{78}{section.Alph0.7}%
+\contentsfinish 

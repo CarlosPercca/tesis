@@ -1,0 +1,78 @@
+% ------------------- ANEXO 2 -------------------
+
+\chapter*{Anexo 2. Instrumento de Investigación} 
+
+Este es el contenido del anexo 2. Instrumento de Investigación.
+% Asegúrate de incluir \usepackage{multirow} y \usepackage{array} en el preámbulo
+\begin{table}[H]
+  \centering
+  \caption{Ficha de recolección de datos para comparación de metaheurísticos}
+  \label{tab:ficha_recoleccion}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{|c|l|p{4cm}|p{4cm}|} % <- Ancho fijo igual
+  \hline
+  % Fila de título
+  \multicolumn{4}{|c|}{\textbf{Tabla comparativa de algoritmos metaheurísticos}} \\
+  \hline
+  % Información del observador (multilínea)
+  \multicolumn{4}{|l|}{
+        \begin{tabular}[c]{@{}l@{}}
+          \textbf{1. Información del observador}  \\
+          \hspace{1em}\textbf{Observador:} \underline{\hspace{3cm}} \\
+          \hspace{1em}\textbf{Fecha:} \underline{\hspace{3cm}} \\
+          \hspace{1em}\textbf{Hora:} \underline{\hspace{3cm}} \\
+          \hspace{1em}\textbf{Ubicación:} \underline{\hspace{3cm}}
+        \end{tabular}
+  } \\
+  \hline
+  % Escala de valoración
+  \multicolumn{4}{|l|}{
+       \begin{tabular}[c]{@{}l@{}}
+             \textbf{2. Escala de valoración de Accuracy:} \\
+                \hspace{1em}Muy bajo [$<60\%$] \\
+                \hspace{1em}Bajo [60--70\%] \\
+                \hspace{1em}Medio [70--80\%] \\
+                \hspace{1em}Alto [80--90\%] \\
+                \hspace{1em}Muy alto [$>90\%$]
+      \end{tabular}
+  } \\
+  \hline
+  % Observación
+  \multicolumn{4}{|l|}{
+    \textbf{Observación:} \underline{\hspace{12cm}}
+  } \\
+  \hline
+  % Fila de etiqueta general de algoritmos
+  \multicolumn{2}{|c|}{} & \multicolumn{2}{c|}{\textbf{Comparación Pre/Post Algoritmo}} \\
+  \hline
+  % Encabezados de columnas
+  \textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Pre-Algoritmo} & \textbf{Post-Algoritmo} \\
+  \hline
+  % Arquitectura (3 filas)
+  \multirow{3}{*}{\textbf{Arquitectura}} & Nº capas conv.         &      &      \\
+  \cline{2-4}
+                                         & Nº filtros             &      &      \\
+  \cline{2-4}
+                                         & Tamaño de kernel (px)  &      &      \\
+  \hline
+  % Parámetros de entrenamiento (3 filas)
+  \multirow{3}{*}{\textbf{Parámetros de entrenamiento}} & Learning rate   &      &      \\
+  \cline{2-4}
+                                                         & Batch size       &      &      \\
+  \cline{2-4}
+                                                         & Épocas           &      &      \\
+  \hline
+  % Métricas de desempeño (5 filas)
+  \multirow{5}{*}{\textbf{Métricas de desempeño}} & Precisión (\%)            &      &      \\
+  \cline{2-4}
+                                                & Recall (\%)               &      &      \\
+  \cline{2-4}
+                                                & F1‑score (\%)             &      &      \\
+  \cline{2-4}
+                                                & Pérdida final              &      &      \\
+  \cline{2-4}
+                                                & Tiempo de entrenamiento (s)&      &      \\
+  \hline
+  \end{tabular}%
+  }
+\end{table}

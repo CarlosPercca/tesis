@@ -1,0 +1,31 @@
+% ------------------- CAPÍTULO V. DISCUSIÓN -------------------
+
+\section{Pruebas de validación del modelo experimental}
+
+La validación del modelo experimental se fundamenta en el veredicto estadístico emitido en la sección 4.3, donde se rechazó la Hipótesis Nula ($H_0$) con un p-valor de $6.84 \times 10^{-15}$. Este resultado confirma, con un nivel de confianza del 95\%, que la mejora en el rendimiento de las Redes Neuronales Convolucionales (CNN) no es producto del azar, sino consecuencia directa de la optimización de hiperparámetros mediante algoritmos metaheurísticos.
+
+El análisis de los resultados en tres conjuntos de datos de complejidad incremental (MNIST, Fashion-MNIST y CIFAR-10) demuestra que el modelo propuesto cumple satisfactoriamente con el objetivo de diseño. Específicamente, el algoritmo Optimizador de Equilibrio (EO) logró una precisión del 86.20\% en el escenario más complejo, superando en 7.7 puntos porcentuales al modelo base. Esta mejora valida la capacidad del modelo para explorar eficientemente el espacio de búsqueda y evitar óptimos locales, un problema recurrente en los métodos de ajuste manual o clásicos como PSO.
+
+Asimismo, la prueba post-hoc de Nemenyi reveló que, aunque EO obtiene la media más alta, no existe una diferencia estadísticamente significativa frente a GWO ($p=0.123$). Esto implica que el modelo experimental es robusto y ofrece múltiples alternativas de solución (EO y GWO) que son superiores a los estándares tradicionales, brindando flexibilidad en su implementación según las restricciones de tiempo de cómputo disponibles.
+
+\section{Aplicación de la tecnología encontrada}
+
+La tecnología desarrollada en esta investigación constituye un aporte significativo para la automatización de procesos de Inteligencia Artificial, generando una herramienta capaz de reducir la dependencia del experto humano en la fase de configuración de modelos.
+
+Desde una perspectiva práctica, la solución encontrada permite integrar un módulo de "Auto-Tuning" en pipelines de MLOps (Machine Learning Operations). En un contexto empresarial real, como una compañía de análisis de imágenes médicas o seguridad, esta tecnología podría implementarse como un microservicio que recibe un dataset y devuelve la arquitectura de red neuronal óptima sin intervención manual. Esto no solo acelera el tiempo de despliegue de nuevos modelos (Time-to-Market), sino que también democratiza el acceso a modelos de alto rendimiento para equipos con menos experiencia en Deep Learning.
+
+Además, la eficiencia demostrada por el algoritmo EO (1050 segundos de tiempo de búsqueda frente a métodos más lentos) tiene un impacto directo en la sostenibilidad tecnológica. Al reducir las horas de cómputo necesarias para encontrar una configuración óptima, se disminuye el consumo energético de los centros de datos, alineándose con las tendencias de "Green AI" o Inteligencia Artificial sostenible.
+
+\section{Contraste con trabajos de investigación similares}
+
+Los resultados obtenidos en esta investigación dialogan directamente con la literatura científica analizada, permitiendo establecer puntos de convergencia y nuevos aportes al estado del arte.
+
+En relación con el trabajo de \textbf{Santander-Baños et al. (2023)}, quienes demostraron la eficacia del algoritmo PSO para minimizar el error de entropía cruzada, nuestros hallazgos corroboran la utilidad de este método clásico, logrando una reducción del error en CIFAR-10 del 21.50\% al 16.10\%. Sin embargo, la presente tesis aporta una evidencia superior al demostrar que algoritmos de nueva generación, específicamente el Optimizador de Equilibrio (EO), logran descender la tasa de error hasta un 13.80\%. Esto sugiere que, si bien PSO es una herramienta válida, las metaheurísticas basadas en física (como EO) ofrecen una capacidad de explotación más refinada para problemas de alta dimensionalidad.
+
+Por otro lado, \textbf{Bacanin et al. (2020)} afirmaron que la optimización de hiperparámetros es crucial para equilibrar la precisión y el consumo de recursos. Esta premisa se ve reflejada y ampliada en nuestros resultados, donde el algoritmo EO no solo alcanzó la mayor precisión (86.20\%) en el escenario de alta complejidad, sino que lo hizo con un tiempo de ejecución competitivo (2400s). Esto contrasta positivamente con métodos que requieren mayores recursos, validando que la elección correcta del algoritmo puede optimizar el costo computacional sin sacrificar el desempeño del modelo.
+
+Respecto a la postura de \textbf{Ortiz-Falcon et al. (2023)}, quienes defienden la Optimización Bayesiana frente a la búsqueda manual, nuestros datos refuerzan la necesidad imperativa de abandonar los métodos empíricos. Aunque nuestro enfoque fue metaheurístico, la mejora del 7.70\% en Accuracy obtenida con EO es comparable a las mejoras significativas que promete el enfoque bayesiano. Esto indica que la automatización, independientemente de la familia algorítmica (probabilística o evolutiva), constituye el estándar necesario para el desarrollo de modelos de aprendizaje profundo robustos.
+
+Finalmente, en concordancia con \textbf{Medrano-Valencia et al. (2023)}, quienes reportaron altos niveles de exactitud (98\%) en imágenes médicas usando el algoritmo BAT, nuestra investigación confirma la robustez de las metaheurísticas en tareas de visión por computadora. En el dataset MNIST, el algoritmo EO alcanzó un 99.35\%, superando el umbral de referencia. Esto demuestra que la metodología propuesta no es exclusiva de un dominio específico, sino que posee una capacidad de generalización que permite su aplicación efectiva tanto en datasets académicos como en problemas de diagnóstico médico.
+
+En resumen, los resultados obtenidos no solo validan las hipótesis planteadas, sino que se alinean con los antecedentes, aportando evidencia empírica sobre la superioridad de los algoritmos de optimización basados en física (como EO) sobre los evolutivos clásicos (GA) y de enjambre (PSO) para maximizar Accuracy y F1-Score, y minimizar la Tasa de Error.

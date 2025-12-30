@@ -1,0 +1,144 @@
+% ------------------- CAPÍTULO II. PLANTEAMIENTO DEL PROBLEMA -------------------
+
+\section{Antecedentes}
+
+
+\textcite{santander_banos_optimizacion_2023}, afirma que la combinación de redes neuronales artificiales y algoritmos metaheurísticos puede mejorar el rendimiento en tareas de estimación o clasificación, dependiendo del problema en cuestión y del tipo de red neuronal utilizada. Además, destaca que la optimización de hiperparámetros por medio de un algoritmo de enjambre de partículas (PSO) que minimiza el error de entropía cruzada categórica, optimiza el funcionamiento de la red neuronal convolucional en la identificación de distintos tipos de arritmias cardíacas.
+
+\textcite{bacanin_optimizing_2020}, afirma que la visión por computadora es una de las tecnologías más avanzadas en la ciencia computacional y que las redes neuronales convolucionales (CNN) son fundamentales en esta área con aplicaciones en campos como la agricultura, los negocios y la salud; además, señala que el rendimiento de una CNN depende en gran medida de la configuración de sus hiperparámetros, cuya elección resulta un proceso demandante que requiere conocimientos técnicos especializados, y afirma que la aplicación de versiones mejoradas de los algoritmos Tree Growth y Firefly permite mejorar la precisión en la clasificación de imágenes y optimizar el uso de recursos computacionales.
+
+\textcite{ortiz_falcon_optimizacibayesiana_2023},  afirma que las redes neuronales artificiales son actualmente uno de los modelos computacionales más utilizados en el ámbito de la inteligencia artificial, dado que imitan el funcionamiento de las redes neuronales biológicas del cerebro humano, y que el ajuste adecuado de sus hiperparámetros es esencial para controlar el proceso de entrenamiento; sostiene que, si bien dichos hiperparámetros suelen definirse aleatoriamente o según la experiencia del desarrollador, la optimización de estos puede realizarse de forma más efectiva mediante métodos avanzados como la optimización bayesiana, y afirma que, tras aplicar este enfoque en tareas de clasificación y segmentación, se observa una mejora significativa del rendimiento respecto a métodos tradicionales, lo que demuestra la importancia de una correcta optimización de hiperparámetros en el desarrollo de modelos de alto desempeño.
+
+\textcite{medrano_valencia_optimizacion_2023}, afirma que la precisión en la clasificación de imágenes de rayos X de tórax para detectar COVID-19 mediante redes neuronales convolucionales depende en gran medida de la correcta selección de hiperparámetros, y sostiene que la utilización del algoritmo metaheurístico BAT para optimizar dichos hiperparámetros permite alcanzar una exactitud del 98\% en datos de validación, demostrando así la eficacia de este método para mejorar el desempeño de modelos CNN en diagnósticos médicos.
+
+
+\section{Descripción y formulación del problema}
+Las Redes Neuronales Convolucionales (CNN) han transformado el ámbito de la clasificación de imágenes, logrando tasas de acierto superiores al 95\% en datasets ampliamente reconocidos como ImageNet. Sin embargo, su desempeño está en gran medida condicionado por la correcta elección de hiperparámetros, que incluyen tanto elementos estructurales como la cantidad de capas, filtros y funciones de activación como parámetros de entrenamiento tasa de aprendizaje, tamaño del lote y métodos de regularización como la tasa de dropout. \cite{basulto_rodriguez_integracion_2018}
+
+La búsqueda manual o clásica de estos hiperparámetros tiende a ser ineficaz, costosa en términos de tiempo computacional y susceptible a resultados no óptimos. En este contexto, los algoritmos metaheurísticos han sido sugeridos como una opción eficaz para automatizar la optimización de hiperparámetros. No obstante, estos algoritmos también enfrentan desafíos, puesto que sus parámetros de configuración pueden impactar de manera considerable en su capacidad de búsqueda, convergencia y rendimiento final. \cite{dominguez_velad_autoajuste_2021}
+
+\subsection{Problema general}
+¿Como los Algoritmos Metaheurísticos mejoran la selección de hiperparametros en Redes Neuronales Convolucionales en imágenes?
+
+\subsection{Problemas específicos}
+¿¿Cómo los algoritmos metaheurísticos mejoran la selección de hiperparámetros en redes neuronales convolucionales para mejorar la precisión del modelo en imágenes?
+
+¿Cómo los algoritmos metaheurísticos mejoran la selección de hiperparámetros en redes neuronales convolucionales para mejorar el puntaje F1 en imágenes?
+
+¿Cómo los algoritmos metaheurísticos mejoran la selección de hiperparámetros en redes neuronales convolucionales para reducir la tasa de error en imágenes?
+
+\section{Objetivos}
+\subsection{Objetivo general}
+Determinar los Algoritmos Metaheurísticos para mejorar la selección de hiperparametros en Redes Neuronales Convolucionales en imágenes
+
+\subsection{Objetivos específicos}
+Determinar los algoritmos metaheurísticos para mejorar la selección de hiperparámetros en redes neuronales convolucionales que incrementen la precisión del modelo en imágenes.
+
+Determinar los algoritmos metaheurísticos para mejorar la selección de hiperparámetros en redes neuronales convolucionales que aumenten el puntaje F1 en imágenes.
+
+Determinar los algoritmos metaheurísticos para mejorar la selección de hiperparámetros en redes neuronales convolucionales que reduzcan la tasa de error en imágenes.
+
+\section{Justificación e importancia de la investigación}
+Se realiza como mínimo en un párrafo por cada uno de estos tipos, justificación teórica, justificación metodológica, justificación práctica, justificación tecnológica.
+
+La clasificación automática de imágenes se ha convertido en una tarea central dentro de la inteligencia artificial, siendo las redes neuronales convolucionales (CNN) uno de los modelos más eficaces para este propósito. Sin embargo, uno de los principales desafíos que enfrentan las CNN es la necesidad de una correcta selección de hiperparámetros, ya que su configuración impacta directamente en el rendimiento del modelo. Esta tarea, en muchos casos, se realiza de manera empírica, lo que limita su eficiencia. Por ello, se hace necesario un estudio sistemático de métodos alternativos que permitan mejorar este proceso. La presente investigación se justifica teóricamente en la necesidad de entender y comparar el comportamiento de distintos algoritmos metaheurísticos aplicados a la optimización de hiperparámetros, aportando así conocimiento científico que fortalezca el campo del aprendizaje profundo y de la computación evolutiva.
+
+Desde el punto de vista metodológico, la investigación se plantea como un experimento comparativo que aplica diferentes algoritmos metaheurísticos a un mismo problema: la optimización de hiperparámetros en CNNs para tareas de clasificación de imágenes. Cada algoritmo será evaluado con métricas de desempeño como la precisión, el F1-score y la tasa de error, generando así evidencia empírica sobre su efectividad relativa. Esta estructura metodológica permite replicar los experimentos, establecer comparaciones objetivas y extraer conclusiones válidas para casos similares. La elección de este diseño no solo responde a la necesidad de un análisis riguroso, sino que también proporciona una base cuantitativa sólida para recomendar el uso de ciertos algoritmos sobre otros según el contexto.
+
+Actualmente, el uso de redes neuronales convolucionales se extiende a múltiples campos como la medicina, la seguridad, el comercio y la agricultura, donde se requiere clasificar imágenes con altos niveles de precisión. Sin embargo, muchas implementaciones dependen de pruebas manuales o experiencia previa para ajustar sus parámetros, lo que puede comprometer la eficiencia del modelo. Esta tesis ofrece una solución práctica al evaluar qué algoritmos metaheurísticos permiten configurar de forma más eficaz estos modelos, según las métricas más importantes del problema. Así, se proporciona una herramienta valiosa para profesionales e ingenieros que necesitan construir modelos más precisos y eficientes sin depender de ajustes empíricos.
+
+En términos tecnológicos, esta investigación promueve la automatización inteligente del ajuste de redes neuronales, aprovechando algoritmos inspirados en procesos naturales como la evolución, el comportamiento de enjambres o la búsqueda aleatoria eficiente. Al determinar qué algoritmos ofrecen mejores resultados para cada tipo de métrica, se contribuye al diseño de sistemas más robustos y adaptativos. Esto permite que futuras aplicaciones de inteligencia artificial puedan entrenarse de manera más rápida, precisa y eficiente, optimizando el uso de los recursos computacionales y mejorando su escalabilidad hacia problemas de mayor complejidad en visión por computadora.
+
+
+
+\section{Limitaciones y viabilidad}
+\textbf{Limitaciones}
+
+La presente investigación considera ciertas condiciones que, si bien no obstaculizan su desarrollo, deben tenerse en cuenta al momento de interpretar los resultados obtenidos. La optimización de hiperparámetros mediante algoritmos metaheurísticos requiere una considerable carga computacional, debido a la necesidad de evaluar múltiples configuraciones de red neuronal convolucional en distintas iteraciones. Esta exigencia técnica se afronta mediante una planificación adecuada y la utilización de recursos accesibles, permitiendo mantener el rigor experimental sin comprometer la viabilidad del estudio.
+
+El proceso de representación de los hiperparámetros dentro de los algoritmos de búsqueda también constituye un aspecto sensible, ya que una codificación poco precisa o rangos mal definidos pueden afectar la eficiencia en la convergencia hacia soluciones óptimas. Este riesgo, sin embargo, se controla a través de pruebas preliminares y ajustes experimentales que permiten asegurar una exploración efectiva del espacio de búsqueda.
+
+Asimismo, se reconoce que no existe una metaheurística que garantice resultados óptimos en todo tipo de problema. Esta característica inherente a los algoritmos evolutivos, lejos de ser una limitación restrictiva, fortalece el enfoque de comparación entre distintos métodos y justifica el análisis de su comportamiento en el contexto específico de la clasificación de imágenes mediante CNN.
+
+El diseño experimental también enfrenta el desafío técnico de integrar dos componentes complejos: por un lado, las redes neuronales profundas; y por otro, los algoritmos metaheurísticos. Esta combinación demanda un trabajo minucioso en la definición de parámetros y la validación de resultados. Sin embargo, se ha considerado una estructura metodológica clara y replicable que permite abordar dicha complejidad sin afectar la calidad ni la ejecución del estudio.
+
+\textbf{Viabilidad}
+
+Viabilidad tecnológica
+La investigación es tecnológicamente viable, ya que se cuenta con acceso a herramientas digitales adecuadas para la implementación de redes neuronales convolucionales y algoritmos metaheurísticos. El entorno de desarrollo necesario puede ser replicado en equipos personales de nivel medio, y no se requiere de infraestructura especializada. Además, la disponibilidad de datos accesibles y reutilizables facilita el entrenamiento de los modelos sin necesidad de procesos adicionales de recopilación o procesamiento, lo cual contribuye a una ejecución técnica eficiente del proyecto.
+
+Viabilidad operativa
+El diseño del estudio ha sido planteado para ser desarrollado de manera individual, con una planificación que contempla una carga de trabajo razonable para un solo investigador durante el periodo establecido. La metodología considera un conjunto acotado de algoritmos y pruebas experimentales que permiten alcanzar los objetivos sin comprometer la calidad del análisis, lo cual asegura que el trabajo pueda ser gestionado, ejecutado y supervisado dentro de un entorno académico estándar sin requerimientos operativos complejos.
+
+Viabilidad económica
+La investigación no implica costos significativos, ya que se realiza con herramientas de libre acceso y no requiere inversiones adicionales en licencias de software ni en la adquisición de datos. Los únicos gastos asociados se limitan al uso habitual de recursos computacionales y energía eléctrica. En caso de requerirse servicios de procesamiento externo, su uso será puntual y controlado, manteniendo la investigación dentro de un presupuesto accesible para el investigador, lo cual garantiza su sostenibilidad económica.
+
+\section{Hipótesis}
+\textbf{Hipótesis general}
+
+Los algoritmos metaheurísticos mejoran significativamente la selección de hiperparámetros en redes neuronales convolucionales para la clasificación de imágenes.
+\\
+
+\textbf{Hipótesis específica}
+
+\begin{itemize}
+    \item Los algoritmos metaheurísticos mejoran significativamente la selección de hiperparámetros en redes neuronales convolucionales para aumentar la precisión del modelo en la clasificación de imágenes.
+    \item Los algoritmos metaheurísticos mejoran significativamente la selección de hiperparámetros en redes neuronales convolucionales para incrementar el puntaje F1 en la clasificación de imágenes.
+    \item Los algoritmos metaheurísticos mejoran significativamente la selección de hiperparámetros en redes neuronales convolucionales para disminuir la tasa de error en la clasificación de imágenes.
+\end{itemize}
+
+\section{Variables}
+
+\subsection{Definición conceptual y operacional de las variables}
+\textbf{
+Variable independiente Algoritmos Metaheurísticos
+}
+\begin{itemize}
+    \item Definición conceptual: Los algoritmos metaheurísticos son métodos de búsqueda y optimización inspirados en procesos naturales o sociales, diseñados para encontrar soluciones aproximadas a problemas complejos donde los métodos exactos son inviables. \cite{oliva_metaheuristics_2021-1}
+    \item Definición operacional: Consiste en la implementación de estos algoritmos como procesos computacionales que, mediante iteraciones y reglas definidas, exploran el espacio de soluciones para identificar configuraciones óptimas. Su eficacia se mide evaluando el desempeño del sistema optimizado mediante métricas cuantificables y comparándolo con otros métodos o condiciones de referencia. \cite{oliva_metaheuristics_2021-1}
+\end{itemize}
+
+\textbf{
+Variable dependiente Hiperparametros en Redes Neuronales Convolucionales
+}
+\begin{itemize}
+    \item Definición conceptual: Son variables externas al modelo que determinan aspectos fundamentales de la arquitectura y el proceso de aprendizaje. Su correcta selección es esencial para el rendimiento y la generalización del modelo. \cite{pap_artificial_2021}
+    \item Definición operacional: Operacionalmente, los hiperparámetros se definen como variables ajustables antes del entrenamiento y su impacto se mide evaluando el desempeño del modelo (precisión, pérdida, tiempo de entrenamiento) tras modificar sus valores, utilizando técnicas de validación cruzada o conjuntos de prueba, y comparando los resultados obtenidos mediante diferentes estrategias de optimización, incluyendo metaheurísticas \cite{oliva_metaheuristics_2021-1}
+\end{itemize}
+
+\subsection{Operacionalización de las variables}
+
+\begin{table}[H]
+\centering
+\caption{Operacionalización de variables}
+\label{tab:operacionalizacion}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{p{3.2cm} p{3cm} p{3.5cm} p{3.5cm} p{3cm}}
+\toprule
+\textbf{Variable} & \textbf{Dimensiones} & \textbf{Indicadores} & \textbf{Ítems} & \multicolumn{1}{c}{\textbf{Escala}} \\
+\midrule
+Algoritmos Metaheurísticos (Independiente) & Eficiencia de búsqueda & Tiempo de convergencia & 
+Tiempo total requerido para encontrar la mejor solución & Razón (segundos/min) \\
+ & Calidad de solución & Precisión del modelo optimizado & 
+Porcentaje de exactitud alcanzado tras la optimización & Razón (\%) \\
+ & Robustez & Consistencia de resultados & 
+Desviación estándar de la precisión en múltiples ejecuciones & Razón \\
+ & Recursos computacionales & Uso de memoria y CPU & 
+Memoria RAM utilizada \newline Porcentaje de CPU durante la ejecución & Razón (MB, \%) \\
+\midrule
+Hiperparámetros en CNN (Dependiente) & Configuración de arquitectura & Número de capas \newline Número de filtros \newline Tamaño de kernel & 
+Número de capas convolucionales \newline Número de filtros \newline Tamaño de kernel & Razón (unidades) \\
+ & Parámetros de entrenamiento & Tasa de aprendizaje \newline Tamaño de batch \newline Épocas & 
+Valor de learning rate \newline Tamaño de batch \newline Número de épocas & Razón \\
+ & Desempeño del modelo & Precisión \newline Recall \newline F1-score \newline Pérdida \newline Tiempo de entrenamiento & 
+Porcentaje de precisión \newline Valor de recall \newline Valor de F1-score \newline Valor de función de pérdida \newline Tiempo total de entrenamiento & Razón (\%) \\
+\bottomrule
+\end{tabular}%
+}
+\caption*{\textit{Nota}. \normalfont Desarrollado en base a la teoría.}
+\end{table}
+
+
+
+
+

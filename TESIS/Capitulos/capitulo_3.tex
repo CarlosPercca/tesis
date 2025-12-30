@@ -1,0 +1,464 @@
+% ------------------- CAPÍTULO III. MARCO TEÓRICO -------------------
+
+
+\section{Antecedentes del trabajo de investigación}
+
+\subsection{Antecedentes internacionales}
+\textcite{agrawal_advancements_2025}, en su artículo ``Advancements in Healthcare Medical Imaging through SHO optimized CNN'', presentan un método novedoso que integra redes neuronales convolucionales (CNN) con el algoritmo metaheurístico Spotted Hyena Optimizer (SHO) para mejorar el análisis de imágenes médicas. La metodología utilizada emplea SHO para optimizar de manera automática los hiperparámetros de la CNN, analizando su efectividad en dos modalidades principales: resonancias magnéticas del cerebro (MRI) y radiografías torácicas. Los hallazgos indican que el modelo SHO-CNN supera de manera significativa a los métodos convencionales, evidenciando mejoras considerables en precisión (15\% menos de errores), sensibilidad (detección de positivos) y especificidad (identificación correcta de negativos), logrando una exactitud del 97.8\% en validación cruzada. Estas conclusiones fortalecen la función esencial de los algoritmos bioinspirados en la creación de sistemas de diagnóstico respaldados por IA, especialmente en aplicaciones médicas donde la exactitud es crucial. De esta manera, la investigación sienta un precedente para próximos estudios en la optimización inteligente de arquitecturas de deep learning en el ámbito de la salud
+
+\textcite{agrawal_automated_2025}, en su artículo ``Automated Healthcare Medical Imaging through EOA Optimized Hyperparameter in CNN'' los investigadores propusieron un método novedoso para mejorar redes neuronales convolucionales (CNN) utilizando el algoritmo Equilibrium Optimizer Algorithm (EOA), enfocado en el diagnóstico por imágenes médicas. La investigación aplicó EOA para el ajuste automático de hiperparámetros en una arquitectura de CNN, empleando conjuntos de datos públicos de imágenes de resonancias magnéticas del cerebro (MRI) y radiografías torácicas que fueron adquiridos de Kaggle. Los hallazgos evidenciaron que el modelo EOA-CNN superó notablemente a otras técnicas metaheurísticas (PSO-CNN, SCA-CNN y GWO-CNN) en métricas importantes como precisión (92.3\% frente a 88.7\% del mejor competidor), sensibilidad (94.1\%) y especificidad (91.8\%). El estudio determinó que EOA optimiza la exploración del espacio de parámetros y disminuye el sobreajuste, subrayando su capacidad para aplicarse en sistemas automatizados de diagnóstico médico sustentados en inteligencia artificial. Estos descubrimientos ofrecen pruebas contundentes acerca de la efectividad de los optimizadores bioinspirados en la aplicación clínica del procesamiento de imágenes
+
+
+\textcite{bose_optimized_2024}, en su artículo ''Optimized CNN Using Manta-Ray Foraging Optimization for Brain Tumour Detection'' , se creó un modelo de red neuronal convolucional (CNN) optimizado con el algoritmo metaheurístico Manta Ray Foraging Optimization (MRFO) para clasificar imágenes de resonancia magnética cerebral en las clases tumoral y no tumoral. Para lograr eso, se empleó MRFO en la optimización automática de los hiperparámetros de la red, enfocándose en el tamaño del lote y la cantidad de épocas. El modelo fue entrenado utilizando 3000 imágenes de MRI, además de un conjunto de validación que contenía 351 imágenes adicionales. La investigación mostró las restricciones de los métodos convencionales respecto a la eficiencia y la exactitud, sugiriendo una CNN mejorada a través de metaheurísticas como una alternativa más eficaz. En contraste con métodos como grid search y random search, el modelo optimizado con MRFO consiguió disminuir el costo computacional y mejorar el rendimiento. Los hallazgos mostraron una exactitud del 99.3\% en entrenamiento y del 98.7\% en validación, destacando la superioridad del método sugerido frente a CNNs tradicionales. El estudio determinó que la incorporación de MRFO en la optimización de hiperparámetros ayuda notablemente a aumentar la efectividad de los modelos de aprendizaje profundo utilizados en el análisis de imágenes médicas
+
+\textcite{srilakshmi_evolving_2023}, en su artículo ''Evolving Convolutional Neural Networks with Meta-Heuristics for Transfer Learning in Computer Vision'', se llevó a cabo un estudio enfocado en la mejora de redes neuronales convolucionales (CNN) utilizando algoritmos metaheurísticos, con el objetivo de optimizar el aprendizaje por transferencia en el ámbito de la visión por computadora. La meta fue aumentar la flexibilidad y efectividad de las CNNs en tareas específicas, superando los obstáculos comunes en la transferencia de conocimiento de modelos preentrenados a nuevos dominios. La metodología integró técnicas de optimización evolutiva junto a arquitecturas CNN, lo que facilitó la mejora de su rendimiento sin necesidad de extensos volúmenes de datos ni un entrenamiento inicial completo. La investigación trató conceptos fundamentales como la configuración de las CNNs, la importancia del aprendizaje transferido y la función de los algoritmos metaheurísticos en la optimización de hiperparámetros. Entre sus aplicaciones destacan el análisis de imágenes médicas y los sistemas de navegación en automóviles autónomos, evidenciando que la fusión de CNNs con metaheurísticas permite abordar problemas complejos con mayor exactitud. Los autores afirman que esta sinergia tecnológica constituye un enfoque alentador para el progreso de la inteligencia artificial, con impactos relevantes en campos como la salud, la robótica y el procesamiento de lenguaje natural
+
+\textcite{trevino_valdes_metaheuristicas_nodate}, en su artículo ''Metaheurísticas y CNN: Comparación de modelos híbridos para mejorar la clasificación de imágenes'', se realizó un análisis comparativo entre una red neuronal convolucional (CNN) estándar y versiones híbridas perfeccionadas con algoritmos metaheurísticos, con el objetivo de optimizar el rendimiento en la clasificación de imágenes. El estudio llevó a cabo la modificación de hiperparámetros en las CNN mediante cuatro algoritmos metaheurísticos bien conocidos: Algoritmos Genéticos (GA), Optimización por Enjambre de Partículas (PSO), Optimización de Lobo Gris (GWO) y Optimización de Ballena Jorobada (WOA). Mediante la fusión de estas metodologías, se consiguió un entrenamiento más robusto en comparación con el método convencional, logrando avances significativos en indicadores como la precisión. Los investigadores destacan que el desempeño de las CNN se ve considerablemente influenciado por la correcta elección de hiperparámetros, lo que hace que aplicar metaheurísticas sea una táctica eficaz para crear modelos más precisos y flexibles en visión por computadora. Este enfoque combinado muestra su relevancia en situaciones donde la clasificación de imágenes necesita gran exactitud
+
+\subsection{Antecedentes nacionales}
+
+\textcite{angeles_diaz_elaboracion_2015}, en su tesis “Elaboración de una solución metaheurística usando un algoritmo genético que permita elaborar la distribución de los horarios académicos”, desarrolló un modelo basado en un algoritmo genético orientado a resolver el problema de asignación de horarios académicos en instituciones de educación superior. La propuesta consideró la generación de una población inicial mediante la técnica GRASP, sobre la cual se aplicaron operadores genéticos de selección, cruce, mutación y elitismo para mejorar las soluciones obtenidas. El caso de estudio se llevó a cabo en la Facultad de Ciencias e Ingeniería de la Pontificia Universidad Católica del Perú, adaptando el modelo a las restricciones y particularidades de la especialidad de Ingeniería Informática. Los resultados indicaron que la estrategia GRASP-Algoritmo Genético permitió generar soluciones viables que cumplían con la mayoría de las restricciones planteadas, resaltando la importancia de contar con una buena población inicial para optimizar el desempeño del algoritmo evolutivo. Asimismo, se concluyó que, aunque el modelo ofreció soluciones de alta calidad, algunas condiciones específicas debían ser tratadas manualmente para ajustarse completamente a las necesidades institucionales. Este trabajo demuestra la efectividad de los algoritmos metaheurísticos, especialmente el algoritmo genético, en la resolución de problemas complejos de optimización combinatoria dentro del ámbito académico.
+
+\textcite{sangana_ramirez_algoritmometaheuristicoparalaoptimizacionde_2024}, en su tesis titulada “Algoritmo metaheurístico para la optimización de consultas SQL en bases de datos distribuidas relacionales”, propuso una solución orientada a mejorar la eficiencia en la ejecución de consultas SQL en entornos de bases de datos distribuidas, aplicando y comparando dos enfoques metaheurísticos: el algoritmo genético y el algoritmo memético. La investigación definió variables, parámetros y restricciones propias del problema de optimización de consultas, permitiendo la adaptación de ambos algoritmos a este contexto específico. A través de experimentación numérica, se evaluó el desempeño de las soluciones generadas, concluyéndose que el algoritmo memético presentó un rendimiento superior al algoritmo genético en escenarios de alta complejidad, caracterizados por bases de datos con gran cantidad de tablas y sitios distribuidos. Este estudio resalta el potencial de los algoritmos metaheurísticos, no solo en problemas clásicos de optimización, sino también en aplicaciones tecnológicas orientadas a la mejora del rendimiento de sistemas de información distribuidos, aportando así una perspectiva innovadora en la optimización de procesos computacionales complejos.
+
+\textcite{Espinola2022}, en su artículo titulado “Metaheurísticas con Python: Casos prácticos”, publicado en la revista Hatun Yachay Wasi, presentan un estudio orientado a demostrar la aplicabilidad de las técnicas metaheurísticas en la resolución de problemas complejos de toma de decisiones en distintos campos. La investigación expone casos prácticos en las áreas de acuicultura, gestión de granjas de cultivo de peces e ingeniería inversa, abordando problemas de optimización caracterizados por un elevado número de variables y restricciones. Para resolver estos desafíos, se implementaron diversos métodos metaheurísticos utilizando el lenguaje de programación Python, permitiendo obtener soluciones óptimas o cuasi-óptimas en tiempos computacionales aceptables. Los resultados resaltan la eficacia de estas herramientas como alternativas versátiles y eficientes para enfrentar problemas reales de alta complejidad, consolidando así el valor de las metaheurísticas en múltiples aplicaciones prácticas.
+
+\textcite{Monzon2019}), en su tesis titulada “Implementación del algoritmo metaheurístico Cuckoo Search para la optimización de cortes en dos dimensiones de productos cerámicos con defectos para la producción de piezas decorativas”, desarrolló un enfoque basado en la metaheurística Cuckoo Search con el propósito de minimizar los residuos generados durante el proceso de corte de cerámicos, problema considerado NP-difícil debido a su elevada complejidad computacional. El estudio aborda además una particularidad poco tratada en investigaciones previas: la presencia de defectos en los materiales, que restringe el corte eficiente de las piezas. La metodología implementada consistió en adaptar y comparar el desempeño del algoritmo Cuckoo Search frente a un algoritmo genético tradicional, evaluando ambos mediante experimentación numérica. Los resultados revelaron que, aunque el algoritmo genético obtuvo mejores soluciones en términos de calidad para el conjunto de datos considerado, el Cuckoo Search demostró un rendimiento prometedor, abriendo nuevas posibilidades para su futura aplicación en la industria cerámica orientada a la optimización de cortes.
+
+\textcite{Araujo2023} realizaron un estudio comparativo orientado a evaluar la eficiencia diagnóstica del cáncer de mama mediante la aplicación de tres algoritmos de aprendizaje automático: Redes Neuronales Convolucionales (CNN), Random Forest (RF) y Naive Bayes (NB). El experimento incluyó un total de 7632 imágenes mamográficas provenientes de la plataforma Kaggle, categorizadas en benignas y malignas. Para evaluar el desempeño de los modelos se consideraron métricas como sensibilidad, especificidad, precisión, exactitud, tiempo de entrenamiento y de diagnóstico. Los resultados demostraron que el algoritmo Naive Bayes superó a CNN y RF en sensibilidad, precisión y tiempos de entrenamiento e identificación; sin embargo, Random Forest mostró mejores valores en especificidad y exactitud frente a los otros modelos. CNN, a pesar de ser una técnica de gran uso en clasificación de imágenes médicas, no obtuvo los mejores resultados en este caso, destacando la importancia de considerar otras técnicas según el contexto del problema. Los autores sugieren explorar modelos de regresión logística para investigaciones futuras, dadas sus ventajas para tratar datos de alta dimensionalidad y relaciones no lineales.
+
+\subsection{Antecedentes locales}
+\textcite{chaparro_cruz_aprendizaje_2018}, en su tesis ''Aprendizaje de redes neuronales artificiales basado en algoritmos evolutivos de inspiración cuántica'', se presentó la propuesta de un algoritmo evolutivo para solucionar problemas de búsqueda local y de convergencia lenta, característicos de los métodos tradicionales de entrenamiento en redes neuronales artificiales. El estudio utilizó un diseño descriptivo no experimental, elaborando un algoritmo evolutivo fundamentado en principios cuánticos, adaptado al problema particular y contrastado con el método tradicional de retropropagación. El modelo se entrenó utilizando el conjunto de datos "Reconocimiento de actividad humana mediante smartphones" del repositorio UCI. Los hallazgos evidenciaron una mejora del 46\% en la duración del entrenamiento y un aumento del 55\% en la convergencia comparado con back-propagation, confirmando la efectividad de las metaheurísticas evolutivas en la optimización del aprendizaje en redes neuronales
+
+\section{Bases teóricas sobre el trabajo de investigación}
+
+\subsection{Redes Neuronales Convolucionales (CNNs)}
+Las Redes Neuronales Convolucionales (CNN, por sus siglas en inglés) (inspiradas en la corteza visual de los mamíferos) son una de las arquitecturas más exitosas y ampliamente utilizadas en la comunidad de aprendizaje profundo, especialmente para tareas de visión por computadora. Las CNN fueron propuestas inicialmente por Fukushima en un artículo seminal, llamado Neocognitron \parencite{fukushima_neocognitron_1980}, basado en el modelo del sistema visual humano propuesto por los premios Nobel Hubel y Wiesel. Posteriormente, Yann LeCun y sus colegas desarrollaron un marco de optimización (basado en retropropagación) para aprender de manera eficiente los pesos del modelo para una arquitectura CNN \parencite{lecun}. Esta técnica de aprendizaje proviene de los Perceptrones Multicapa (MLP), considerados como una de las primeras formas de redes neuronales capaces de aproximar funciones no lineales complejas \parencite{Pinkus_1999}. \autoref{fig:CNN_Architecture} representa uno de los primeros modelos de CNN propuestos por LeCun y su equipo.
+
+En esencia, las CNN están conformadas por tres tipos fundamentales de capas: convolucionales, de activación no lineal y de agrupamiento (pooling). Las primeras realizan la operación de convolución sobre la imagen, utilizando un filtro o núcleo que se desliza sobre ella para extraer características representativas. Las capas no lineales, por su parte, aplican funciones de activación de manera punto a punto sobre las características extraídas, facilitando el modelado de relaciones no lineales dentro de los datos. Finalmente, las capas de agrupamiento reducen la resolución espacial de las representaciones, resumiendo la información de pequeñas regiones a través de operaciones estadísticas como el promedio o el valor máximo \parencite{shervin}.
+
+Una de las diferencias clave entre las CNN y las redes totalmente conectadas radica en la conexión local de sus unidades: cada nodo en una capa recibe entradas solo de una pequeña región de la capa anterior, definida como campo receptivo. Este enfoque de conectividad local, junto con el mecanismo de compartición de pesos mediante el uso de un núcleo deslizante, contribuye a reducir drásticamente el número total de parámetros en comparación con redes como el Perceptrón Multicapa (MLP), donde todas las neuronas de una capa se conectan con todas las neuronas de la siguiente capa \parencite{Pinkus_1999}. Además, el apilamiento de varias capas convolucionales permite que las capas superiores capturen patrones de mayor complejidad y amplitud espacial.
+
+El uso de CNN ha revolucionado diversos campos de la visión por computadora, aplicándose con éxito en tareas como segmentación semántica \parencite{Shelhamer2014FullyCN}, segmentación de imágenes médicas \parencite{Ronneberger2015UNetCN}, detección de objetos \parencite{Ren2015FasterRT},  generación de imágenes de alta resolución a partir de resoluciones bajas \parencite{Dong2014LearningAD}, mejora de imágenes en condiciones de baja iluminación \parencite{Lore2016LLNetAD}, generación de descripciones automáticas para imágenes y videos \parencite{You2016ImageCW} y muchos mas. Entre las arquitecturas de CNN más representativas se encuentran AlexNet \parencite{Krizhevsky}, ZFNet \parencite{Zeiler2013VisualizingAU}, VGGNet \parencite{Simonyan2014VeryDC}, ResNet \parencite{He2015DeepRL}, GoogLeNet \parencite{Szegedy2014GoingDW}, MobileNet \parencite{Howard2017MobileNetsEC}y DenseNet \parencite{Huang2016DenselyCC}.
+
+\begin{figure}[H]
+    \centering
+    \caption{Arquitectura de una Red Neuronal Convolucional (CNN), que muestra las dos operaciones principales: convolución y agrupamiento.}
+    \includegraphics[scale=1.5]{Figuras/figure-1.png}
+    \caption*{\textit{Nota}. \normalfont Figura adaptada de “Architecture of a Convolutional Neural Network (CNN), showing the main two operations of convolution and pooling”, por Yann LeCun.}
+    \label{fig:CNN_Architecture}
+\end{figure}
+
+
+
+\subsubsection{Optimización de Hiperparámetros}
+Los hiperparámetros son elementos clave en una red neuronal convolucional (CNN) que deben establecerse antes del inicio del entrenamiento, ya que no son ajustados automáticamente por el proceso de aprendizaje. Su configuración correcta impacta de forma directa en el rendimiento general de la red, influenciando tanto la precisión del modelo como la eficiencia del entrenamiento \parencite{Mjahad2023EfficientEO}. Entre los hiperparámetros más relevantes en las CNN se destacan los siguientes:
+
+\begin{itemize}
+    \item Número de capas \parencite{Victoria2020AutomaticTO}: Una CNN convencional típicamente consta de múltiples capas, incluidas capas convolucionales, capas de activación (por ejemplo, ReLU), capas de agrupamiento (pooling) y capas totalmente conectadas.
+    \item Tamaño del filtro (kernel) \parencite{Young2015OptimizingDL}: Este parámetro define las dimensiones de los filtros aplicados en las capas convolucionales. Los tamaños más frecuentemente utilizados son 3 × 3, 5 × 5 y 7 × 7, seleccionados en función del nivel de detalle que se desea capturar en la imagen de entrada.
+
+    \item Número de filtros \parencite{Cui2019ANH}: La cantidad de filtros que se aplica en cada capa convolucional determina la profundidad de los mapas de características resultantes. Un mayor número de filtros permite al modelo representar patrones más complejos, aunque incrementa también los requerimientos computacionales y de memoria.
+
+    \item Stride (paso) \parencite{Lee2018OptimalHT}: El stride indica cuántos píxeles se desplaza el filtro sobre la imagen en cada operación de convolución. Valores como 1 o 2 son comunes, siendo que un stride mayor reduce la resolución espacial de la salida y acelera el procesamiento, pero puede sacrificar detalles.
+
+    \item Padding (relleno) \parencite{Lee2018OptimalHT}: Para evitar la reducción progresiva de las dimensiones de los mapas de características, se aplica padding a la entrada antes de la convolución. Los esquemas habituales son 'same', que conserva el tamaño de la entrada, y 'valid', que no añade relleno, resultando en una salida más pequeña. 
+    
+
+    \item Función de activación \parencite{Kiliarslan2021RSigELUAN}: Las funciones de activación permiten introducir no linealidad en la red, siendo ReLU la más utilizada por su eficacia y bajo costo computacional. Otras opciones incluyen leaky ReLU y Sigmoid, elegidas en función de la naturaleza de la tarea y la arquitectura de la red.
+    \item Capas totalmente conectadas [48]: Estas capas están situadas al final de la red y son responsables de tomar las características extraídas para realizar la clasificación o regresión final. La cantidad de neuronas en estas capas varía según la dificultad de la tarea y el número de categorías a predecir. 
+    \item Pooling (agrupamiento) \parencite{Zou2019IntegrationOR}: Las capas de pooling reducen las dimensiones espaciales de los mapas de características generados por las capas convolucionales. Las técnicas más comunes son max pooling y average pooling, generalmente empleando una ventana de 2 × 2 para disminuir la resolución y la cantidad de parámetros a procesar.
+
+    
+    \item Fully connected layers(Capas totalmente conectadas) \parencite{Basha2020AutoFCLAT}: Estas capas están situadas al final de la red y son responsables de tomar las características extraídas para realizar la clasificación o regresión final. La cantidad de neuronas en estas capas varía según la dificultad de la tarea y el número de categorías a predecir.
+    \item Dropout \parencite{Dahl2013ImprovingDN}: Este método de regularización desactiva aleatoriamente una fracción de neuronas durante el entrenamiento, evitando así que la red se adapte en exceso a los datos de entrenamiento (overfitting). Los valores típicos para la tasa de dropout oscilan entre 0.2 y 0.5.
+    \item Batch size (Tamaño del lote) \parencite{Radiuk2017ImpactOT}: Representa la cantidad de ejemplos procesados antes de actualizar los pesos de la red. Lotes pequeños pueden mejorar la generalización, pero requieren mayor tiempo de cómputo por iteración; mientras que lotes grandes aceleran el entrenamiento, aunque con posible pérdida de capacidad de generalización.
+    \item Número de épocas \parencite{PutraUtama2022PSOBH}: Define cuántas veces el conjunto completo de datos de entrenamiento se presenta a la red. Un número insuficiente puede resultar en un modelo subentrenado, mientras que un número excesivo incrementa el riesgo de sobreajuste.
+    \item Learning rate(taza de aprendizaje) \parencite{Zeiler2012ADADELTAAA}: Este parámetro controla la magnitud de los ajustes realizados en los pesos de la red en cada iteración. Tazas bajas favorecen una convergencia estable pero lenta, en tanto que tasas elevadas pueden provocar oscilaciones e inestabilidad durante el aprendizaje.
+    \item Optimizador \parencite{Glehre2014ADASECANTRA}: Los optimizadores son algoritmos que guían la actualización de los pesos en función del gradiente de la función de error. Los más utilizados en CNN son el descenso de gradiente estocástico (SGD), Adam y RMSprop, cada uno con características específicas en cuanto a velocidad de convergencia y adaptación de la tasa de aprendizaje.
+    
+\end{itemize}
+
+La elección adecuada de estos hiperparámetros depende de la naturaleza del problema a resolver, las características del conjunto de datos y las capacidades computacionales disponibles. Por ello, la optimización y ajuste de hiperparámetros suele requerir experimentación iterativa o el uso de algoritmos de búsqueda sistemática para identificar la configuración óptima de la arquitectura CNN para una tarea específica.
+
+
+
+
+\subsubsection{Optimización de problemas y la metaheuristica}
+Los problemas de optimización constituyen una parte fundamental en diversos campos de la ingeniería, economía, ciencias computacionales y ciencias aplicadas, ya que permiten encontrar soluciones óptimas o satisfactorias bajo ciertas restricciones. En términos generales, un problema de optimización consiste en minimizar o maximizar una función objetivo $f(a)$, donde $a$ es un conjunto de variables de decisión dentro de un espacio de búsqueda definido. Este tipo de problemas pueden clasificarse en dos grandes grupos: problemas de optimización sin restricciones y con restricciones. Los primeros buscan la mejor solución sin limitaciones explícitas, mientras que los segundos imponen restricciones de igualdad e inequidad que la solución debe satisfacer \parencite{Tomar2024MetaheuristicAF}.
+
+
+La dificultad de resolver estos problemas radica en que la función objetivo puede presentar características no lineales, discontinuidades o derivadas no definidas, lo que impide la aplicación de métodos analíticos clásicos como la derivación o el gradiente. Además, en muchos casos, la función objetivo no es expresada de manera explícita, o el espacio de búsqueda es tan vasto que una enumeración exhaustiva es inviable. En este contexto aparecen los denominados problemas de tipo NP (nondeterministic polynomial time), en los cuales encontrar una solución exacta en un tiempo razonable es computacionalmente inviable, como ocurre en problemas clásicos como el "viajante de comercio" o la "coloración de grafos" \parencite{Tomar2024MetaheuristicAF}.
+
+Para abordar estos problemas complejos de optimización, se han desarrollado diversas estrategias denominadas metaheurísticas. Estas constituyen una clase de algoritmos de búsqueda que no garantizan encontrar la solución globalmente óptima, pero que ofrecen soluciones suficientemente buenas en tiempos de cómputo razonables. A diferencia de los métodos tradicionales de optimización, que requieren información explícita sobre la función objetivo (como derivadas o gradientes), las metaheurísticas emplean técnicas basadas en la exploración y explotación del espacio de búsqueda mediante reglas inspiradas en fenómenos naturales, procesos evolutivos, física estadística o comportamiento colectivo \parencite{Tomar2024MetaheuristicAF}.
+
+Entre las principales características de las metaheurísticas destaca su capacidad para manejar problemas de optimización no lineales, multimodales y de gran dimensión. Estas metodologías resultan particularmente útiles en situaciones donde no es posible formular un modelo matemático explícito de la función objetivo o donde las restricciones del problema son complejas o inciertas. Los algoritmos metaheurísticos pueden dividirse en diversas categorías, como los basados en evolución (por ejemplo, algoritmos genéticos), inspirados en la naturaleza (como la optimización por enjambre de partículas), basados en física (como el recocido simulado) o aleatorios \parencite{Tomar2024MetaheuristicAF}.
+
+Una gran parte de estos algoritmos es de tipo poblacional, es decir, manipulan un conjunto de soluciones simultáneamente con el fin de explorar múltiples regiones del espacio de búsqueda, incrementando así la probabilidad de encontrar una solución cercana al óptimo global. Este enfoque es especialmente valioso en problemas reales, donde la búsqueda de soluciones óptimas involucra múltiples objetivos, restricciones conflictivas y entornos inciertos, como sucede en el diseño de ingeniería, planificación logística, ruteo de redes de internet o planificación de recursos limitados \parencite{Tomar2024MetaheuristicAF}.
+
+Cabe señalar que un problema de optimización puede expresarse formalmente de la siguiente manera:
+\[
+\text{minimize} \quad f_1(a),\, \dots,\, f_i(a),\, \dots,\, f_I(a), \quad a = (a_1,\, \dots,\, a_d)
+\]
+
+Sujeta a:
+\[
+p_k(a) = 0,\quad (j = 1, 2, \dots, J)
+\]
+\[
+s_t(a) \leq 0,\quad (k = 1, 2, \dots, K)
+\]
+
+
+En este contexto, $p_k$ y $s_t$ representan respectivamente las restricciones de igualdad y desigualdad, mientras que $f_1, \dots, f_I$ conforman el conjunto de funciones objetivo. Si se tiene $I = 1$, el problema se denomina optimización de un solo objetivo; en cambio, cuando $I \geq 2$, se considera un problema de optimización multiobjetivo \parencite{Tomar2024MetaheuristicAF}.
+
+Es importante señalar que las funciones $f_i$, $p_k$ y $s_t$ pueden no ser lineales. En caso de que todas sean lineales, el problema se simplifica a uno de programación lineal, el cual puede resolverse mediante el método \textit{simplex} propuesto por Dantzig en 1963. No obstante, para problemas no lineales, las metaheurísticas se emplean frecuentemente como estrategia de resolución, debido a su capacidad para enfrentar la complejidad y la incertidumbre asociadas a este tipo de problemas.
+
+Además, las restricciones de desigualdad $s_t$ pueden modificarse cambiando su signo a $-s_t$, y un problema de minimización puede transformarse en uno de maximización reemplazando $f_i$ por $-f_i$. Esto pone de manifiesto la flexibilidad de la optimización matemática para adaptarse a distintas clases de problemas reales \parencite{Tomar2024MetaheuristicAF}.
+
+Una de las formas más básicas de optimización corresponde a la optimización de funciones sin restricciones. En este contexto, la función de Ackley es frecuentemente utilizada como prueba, ya que presenta un mínimo global en el punto $(0,0)$, permitiendo validar y evaluar algoritmos de optimización sin restricciones.
+
+En términos matemáticos, los problemas de optimización consisten en seleccionar la mejor opción dentro de un conjunto de alternativas viables. Estos problemas se caracterizan por definir una función objetivo con una o más variables, así como un conjunto de restricciones, las cuales pueden ser discretas o continuas según la naturaleza de las variables consideradas.
+
+El número de variables que intervienen en la función objetivo influye de manera significativa en la complejidad del problema de optimización. En este sentido, los denominados problemas NP (tiempo polinomial no determinista) constituyen una categoría de problemas de optimización que pueden ser resueltos en tiempo polinomial mediante algoritmos no deterministas. Muchos problemas de optimización del mundo real pertenecen a esta clase, como se muestra en la Figura \ref{fig:NP_Problem}.
+
+\begin{figure}[H]
+    \centering
+    \caption{Ilustración del problema NP, que representa una categoría de problemas de optimización que pueden resolverse en tiempo polinomial mediante algoritmos no deterministas.}
+    \includegraphics[scale=0.5]{Figuras/figure-2.png} % Cambia 'np_problem.png' por la ruta real de la imagen
+    \caption*{\textit{Nota}. \normalfont Figura adaptada de “Metaheuristic Algorithms for Optimization: A Brief Review”, por Tomar, Bansal y Singh (2024).}
+    \label{fig:NP_Problem}
+\end{figure}
+
+\subsubsection{Genetic Algorithm (GA)}
+\section{Algoritmo Genético (GA)}
+
+El Algoritmo Genético (GA) es una técnica de optimización perteneciente a la familia de los algoritmos evolutivos (EA), ampliamente utilizada para resolver problemas de búsqueda en espacios discretos. Este método fue propuesto inicialmente por John Holland y posteriormente difundido por David Goldberg \parencite{Goldberg1988GeneticAA}, demostrando ser eficaz en la resolución de diversos problemas de optimización, especialmente aquellos que requieren una exploración exhaustiva del espacio de soluciones.
+
+El GA está inspirado en los principios de la selección natural postulada en la teoría darwiniana, replicando el proceso de ``supervivencia del más apto''. Su funcionamiento consiste en un ciclo iterativo donde una población de soluciones posibles evoluciona progresivamente con el objetivo de encontrar configuraciones de alta calidad. Para iniciar este proceso, se requiere definir:
+\begin{itemize}
+    \item Una codificación genética que represente las posibles soluciones dentro del espacio de búsqueda.
+    \item Una función de evaluación (fitness) que cuantifique el desempeño o adecuación de cada solución, generalmente relacionada con la función objetivo del problema de optimización.
+\end{itemize}
+
+El algoritmo comienza generando aleatoriamente una población inicial de soluciones, evaluando su desempeño mediante la función de aptitud. A partir de esta evaluación, se seleccionan de manera probabilística los individuos que actuarán como progenitores, privilegiando aquellos con mejor desempeño. Mediante operadores genéticos como el cruce (\textit{crossover}) y la mutación, se generan nuevas soluciones (descendencia), que son evaluadas nuevamente. La población para la siguiente generación se conforma con los mejores individuos entre la generación actual y la descendencia. Este proceso se repite hasta cumplir con un criterio de parada, como la convergencia de la población o la obtención de una solución satisfactoria \parencite{Li2022GAAFSA}
+
+El GA se destaca por su capacidad para encontrar soluciones aceptables en tiempos razonables, lo que lo convierte en una estrategia útil para problemas complejos de optimización, como la búsqueda de configuraciones óptimas de hiperparámetros en redes neuronales convolucionales. Además, su simplicidad y eficiencia justifican su uso en este tipo de tareas, donde el espacio de búsqueda es discreto y la combinación adecuada de parámetros puede mejorar significativamente el rendimiento del modelo \parencite{Katoch2020ARO}. En estudios recientes, el GA ha sido empleado para la optimización de funciones de activación en redes neuronales binarias (BNNs), demostrando su aplicabilidad en problemas relacionados con el aprendizaje profundo \parencite{Li2022GAAFSA}.
+
+
+\subsection{Optimización por Enjambre de Partículas (PSO)}
+La Optimización por Enjambre de Partículas (PSO) es un algoritmo de optimización estocástico basado en población. Se sabe que PSO mantiene dos poblaciones: una población de posiciones actuales de las partículas (es decir, \textit{pbest}) y una población de las mejores posiciones alcanzadas por las partículas hasta la fecha (es decir, \textit{gbest}). La primera se considera como las soluciones candidatas en el espacio de búsqueda, mientras que la segunda se utiliza para guiar la actualización de la primera.
+
+En el sistema PSO, cada partícula está asociada con dos propiedades: el vector de velocidad $\mathbf{V}$ y el vector de posición $\mathbf{X}$. La partícula se desplaza en el espacio de búsqueda con una velocidad que se ajusta dinámicamente de acuerdo tanto con su propia experiencia como con la experiencia de sus compañeras del enjambre simultáneamente.
+
+Matemáticamente, la velocidad y la posición de las partículas se actualizan de acuerdo con las siguientes fórmulas:
+
+\begin{equation}
+v_{id}(t+1) = \omega \times v_{id}(t) + c_1 r_1 \left[p_{id}(t) - x_{id}(t)\right] + c_2 r_2 \left[p_{gd}(t) - x_{id}(t)\right]
+\end{equation}
+
+\begin{equation}
+x_{id}(t+1) = x_{id}(t) + v_{id}(t+1)
+\end{equation}
+
+donde $c_1$ y $c_2$ son los coeficientes de aceleración que reflejan el peso de los términos estocásticos de aceleración que atraen a cada partícula hacia las posiciones \textit{pbest} y \textit{gbest}, respectivamente. Los valores $r_1$ y $r_2$ son dos números aleatorios generados uniformemente en el intervalo $(0,1)$. Este comportamiento presenta características similares al parámetro de temperatura en el recocido simulado (\textit{Simulated Annealing, SA}). El parámetro $\omega$ representa el peso de inercia utilizado para equilibrar la búsqueda global y local. En general, un valor alto de $\omega$ facilita la exploración global, mientras que un valor bajo tiende a favorecer la explotación local.
+
+La posición de la $i$-ésima partícula puede representarse mediante un vector de $D$ dimensiones:
+
+\begin{equation*}
+\mathbf{X}_i = [x_{i1}, x_{i2}, \dots, x_{ij}, \dots, x_{iD}]
+\end{equation*}
+
+donde $x_{ij} \in [x_{\min}, x_{\max}]$ denota la posición en la $j$-ésima dimensión de la $i$-ésima partícula. La velocidad correspondiente es:
+
+\begin{equation*}
+\mathbf{V}_i = [v_{i1}, v_{i2}, \dots, v_{ij}, \dots, v_{iD}]
+\end{equation*}
+
+donde $v_{ij} \in [v_{\min}, v_{\max}]$ se utiliza para reducir la probabilidad de que las partículas abandonen el espacio de búsqueda.
+
+La mejor posición previa (la que proporciona el mejor valor de aptitud) de la $i$-ésima partícula se registra como \textit{pbest} y se denota por:
+
+\begin{equation*}
+\mathbf{P}_i = (p_{i1}, p_{i2}, \dots, p_{ij}, \dots, p_{iD})
+\end{equation*}
+
+mientras que la mejor posición global de todo el enjambre alcanzada hasta ahora se registra como \textit{gbest} e indicada como:
+
+\begin{equation*}
+\mathbf{P}_g = (p_{g1}, p_{g2}, \dots, p_{gj}, \dots, p_{gD}).
+\end{equation*}
+
+El pseudocódigo del algoritmo PSO estándar puede describirse de manera sucinta como sigue:
+
+\begin{flushleft}
+1. Inicializar aleatoriamente el enjambre de partículas. \\
+2. Mientras no se alcance el número máximo de iteraciones o el criterio de parada hacer: \\
+\hspace*{0.5cm} 2.1 Evaluar la aptitud de cada partícula. \\
+\hspace*{0.5cm} 2.2 Para cada partícula $n=1$ hasta el número total de partículas hacer: \\
+\hspace*{1cm} 2.2.1 Encontrar $pbest$. \\
+\hspace*{1cm} 2.2.2 Encontrar $gbest$. \\
+\hspace*{1cm} 2.2.3 Para cada dimensión $d=1$ hasta $D$ hacer: \\
+\hspace*{1.5cm} 2.2.3.1 Actualizar la velocidad usando la Ec. (3.1). \\
+\hspace*{1.5cm} 2.2.3.2 Actualizar la posición usando la Ec. (3.2). \\
+\hspace*{1cm} Fin Para \\
+\hspace*{0.5cm} Fin Para \\
+\hspace*{0.5cm} 2.3 Actualizar el peso de inercia según la estrategia correspondiente. \\
+Fin Mientras.
+\end{flushleft}
+
+\begin{figure}[H]
+    \centering
+    \caption{Representación gráfica de la evolución de partículas en el sistema PSO.}
+    \includegraphics[scale=0.5]{Figuras/figure-3.png} 
+    \caption*{\textit{Nota}. \normalfont Figura adaptada de “MPSO: Modified particle swarm optimization and its applications”, por Tian y Shi (2018).}
+    \label{fig:PSO_Evolution}
+\end{figure}
+
+\subsubsection{Ant Colony Optimization (ACO)}
+Ant Colony Optimization (ACO) se categoriza como parte de la inteligencia de enjambre (\textit{Swarm Intelligence, SI}), inspirada en el comportamiento social de los enjambres \parencite{SILVAJUNIOR20132224}. La inteligencia de enjambre está relacionada con la transformación del conocimiento sobre la capacidad de los insectos para resolver problemas de manera cooperativa en métodos artificiales de resolución de problemas \parencite{bonabeau_inspiration_2000}. Existen muchas técnicas inspiradas en el comportamiento de las hormigas, y ACO es el ejemplo más exitoso de los algoritmos basados en hormigas \parencite{DORIGO2000851}.
+
+ACO fue introducido por primera vez por Marco Dorigo en 1992, cuyo concepto se originó a partir del comportamiento de búsqueda de alimento de algunas especies de hormigas, particularmente en su capacidad para descubrir la ruta más corta entre su nido y las fuentes de alimento. Como describen \parencite{DORIGO2000851}, cuando las hormigas caminan en busca de alimento, depositan una sustancia química olorosa conocida como feromona en el camino, formando un rastro de feromonas. 
+
+Al elegir su camino hacia las fuentes de alimento, las hormigas son capaces de detectar la feromona y es más probable que sigan la ruta con una mayor concentración de esta sustancia. Este rastro de feromonas permite que las hormigas lleguen a buenas fuentes de alimento que han sido exploradas previamente por otras hormigas.
+
+En 1992, el primer sistema ACO, conocido como \textit{Ant System (AS)}, fue propuesto por Marco Dorigo en su tesis doctoral. Desde entonces, ACO ha comenzado a atraer la atención de muchos investigadores y actualmente existen múltiples campos de aplicación del ACO.
+
+
+\subsubsection{Gray Wolf Optimizer (GWO)}
+
+El algoritmo \textit{Gray Wolf Optimizer} (GWO) es un método de optimización inspirado en la naturaleza, propuesto en 2014 \parencite{MIRJALILI201446}. Se considera uno de los algoritmos fundamentales de inteligencia de enjambre (SI), utilizado para estimar el óptimo global en problemas de optimización. Al igual que otros algoritmos basados en SI, GWO trata el problema de optimización como una caja negra, sin necesidad de información del gradiente para realizar el proceso de búsqueda de soluciones.
+
+La inspiración principal del GWO se basa en dos aspectos: la jerarquía social y la estrategia de caza de las manadas de lobos grises. En cuanto a la estructura jerárquica, una manada de lobos está organizada en tres niveles de liderazgo: \textit{Alpha}, \textit{Beta} y \textit{Delta}. Los lobos restantes se denominan \textit{Omega}, como se observa en la Figura~\ref{fig:GWO_Hierarchy}. Las decisiones relacionadas con la caza, migración, apareamiento, entre otras actividades de la manada, se determinan a través de esta jerarquía social.
+
+\begin{figure}[H]
+    \centering
+    \caption{Jerarquía social en la manada de lobos grises en el algoritmo GWO.}
+    \includegraphics[scale=0.5]{Figuras/figure-4.png} 
+    \caption*{\textit{Nota}. \normalfont Figura adaptada de ``Recent Advances in Grey Wolf Optimizer, its Versions and Applications: Review'', por Makhadmeh et al. (2024).}
+    \label{fig:GWO_Hierarchy}
+\end{figure}
+
+En cuanto a la técnica de caza, el GWO modela matemáticamente el comportamiento de los lobos grises al rodear a su presa, simulando este proceso en un espacio bidimensional. El mecanismo de cerco se expresa de la siguiente manera:
+
+\begin{equation}
+    \tau = \left| \mu \cdot X(z) - Y(z) \right|,
+\end{equation}
+
+donde $X(z)$ representa la posición de la presa en la iteración $z$, $Y(z)$ indica la posición del lobo en la iteración $z$, y $\mu = 2 \cdot rand_1$, siendo $rand_1$ un número aleatorio uniformemente distribuido en el rango $(0,1)$.
+
+Cabe destacar que este modelo puede extenderse a espacios de búsqueda de cualquier dimensión, permitiendo definir la distancia relativa entre los lobos artificiales y las presas en un espacio $n$-dimensional.
+
+El movimiento de los lobos para rodear a la presa se modela con las siguientes expresiones:
+
+\begin{equation}
+    Y(z+1) = X(z) - \nu \cdot \tau,
+\end{equation}
+
+\begin{equation}
+    \nu = 2\tilde{a} \cdot rand_2 - \tilde{a},
+\end{equation}
+
+donde $\tilde{a}$ es un parámetro que disminuye linealmente de 2 a 0 durante las iteraciones, y $rand_2$ es otro número aleatorio uniformemente distribuido en el rango $(0,1)$.
+
+La toma de decisiones basada en los tres mejores lobos (Alpha, Beta y Delta) se expresa matemáticamente como:
+
+\begin{equation}
+    \tau_\alpha = \left|\mu_1 \cdot Y_\alpha - Y\right|,\quad
+    \tau_\beta = \left|\mu_2 \cdot Y_\beta - Y\right|,\quad
+    \tau_\delta = \left|\mu_3 \cdot Y_\delta - Y\right|,
+\end{equation}
+
+\begin{equation}
+    Y_1 = Y_\alpha - \nu_1 \cdot \tau_\alpha,\quad
+    Y_2 = Y_\beta - \nu_2 \cdot \tau_\beta,\quad
+    Y_3 = Y_\delta - \nu_3 \cdot \tau_\delta,
+\end{equation}
+
+\begin{equation}
+    Y(z+1) = \frac{Y_1 + Y_2 + Y_3}{3},
+\end{equation}
+
+donde $Y_\alpha(z)$ corresponde a la posición del lobo Alpha (mejor solución encontrada), $Y_\beta(z)$ representa la posición del lobo Beta (segunda mejor solución) y $Y_\delta(z)$ la del lobo Delta (tercera mejor solución) en la iteración $z$.
+
+Las ecuaciones anteriores permiten calcular tres vectores de posición considerando a los tres líderes de la manada, que luego son promediados para actualizar la posición de cada lobo en la población. Este enfoque equilibra la exploración global y la explotación local en el espacio de búsqueda.
+
+El pseudocódigo del GWO:
+
+\begin{flushleft}
+1. Inicializar aleatoriamente la población de lobos artificiales $Y_i$, donde $i = 1, 2, \dots, n$. \\
+2. Asignar los valores iniciales a los parámetros de control principales: $\tilde{a}$, $\nu$, y $\mu$. \\
+3. Mientras no se cumpla la condición de parada, hacer: \\
+\hspace*{0.5cm} 3.1 Evaluar y ordenar a los lobos calculando sus valores de la función objetivo. \\
+\hspace*{0.5cm} 3.2 Seleccionar o actualizar, si es necesario, las mejores posiciones: $Y_{\alpha}(z)$, $Y_{\beta}(z)$ y $Y_{\delta}(z)$. \\
+\hspace*{0.5cm} 3.3 Para cada lobo $Y_i$, donde $i = 1$ hasta $n$, hacer: \\
+\hspace*{1cm} 3.3.1 Actualizar los parámetros de control: $\tilde{a}$, $\nu$, y $\mu$. \\
+\hspace*{1cm} 3.3.2 Actualizar la posición del agente de búsqueda actual usando la Ec. (3.8). \\
+\hspace*{0.5cm} Fin Para. \\
+4. Fin Mientras. \\
+5. Retornar la mejor solución obtenida $Y_{\alpha}$. \\
+\end{flushleft}
+
+\subsubsection{Equilibrium Optimizer (EO)}
+
+El algoritmo Equilibrium Optimizer (EO) es una técnica de optimización reciente basada en principios físicos, propuesta para abordar problemas de optimización continua \parencite{Faramarzi}. Su principal ventaja radica en la capacidad de alterar aleatoriamente la solución mediante mecanismos eficientes de exploración y explotación. En este método, las partículas y sus concentraciones representan agentes de búsqueda, similar al comportamiento observado en el algoritmo Particle Swarm Optimization (PSO), donde las posiciones de las partículas equivalen a las concentraciones de EO. Los agentes de búsqueda actualizan aleatoriamente sus concentraciones en relación con las mejores soluciones obtenidas hasta el momento, conocidas como candidatos de equilibrio, con el objetivo final de alcanzar un estado de equilibrio (la solución óptima) \parencite{Faramarzi}.
+
+\subsubsection{Inspiración}
+
+El diseño de EO se inspira en la ecuación física de balance de masa, la cual se basa en la conservación de la masa entrante, saliente y generada dentro de un volumen de control. La ecuación diferencial ordinaria de primer orden que describe este equilibrio es:
+
+\begin{equation}
+V\frac{dC}{dt} = QC_{eq} - QC + G
+\end{equation}
+
+donde $V$ representa el volumen de control, $C$ es la concentración de partículas dentro del volumen, $Q$ es la tasa de flujo volumétrico, $C_{eq}$ es la concentración de equilibrio sin generación interna y $G$ es la tasa de generación de masa interna. Cuando $\frac{dC}{dt} = 0$, se alcanza un estado de equilibrio estable. La tasa de recambio, $Q/V$, se define como el inverso del tiempo de residencia.
+
+Al reorganizar la ecuación, se obtiene:
+
+\begin{equation}
+\frac{dC}{dt} = \frac{C_{eq} - C}{V} + \frac{G}{V}
+\end{equation}
+
+La integración de esta expresión en el tiempo resulta en:
+
+\begin{equation}
+C = C_{eq} + (C_0 - C_{eq})F + \frac{G}{V}(1 - F)
+\end{equation}
+
+donde $F$ se calcula como:
+
+\begin{equation}
+F = \exp\left(-\frac{t - t_0}{V}\right)
+\end{equation}
+
+En estas ecuaciones, $C_0$ y $t_0$ corresponden a la concentración y tiempo iniciales, respectivamente.
+
+\subsubsection{Pool de Equilibrio y Candidatos ($C_{eq}$)}
+
+El estado de equilibrio es la meta deseada del algoritmo, representando la solución óptima global \parencite{Faramarzi}. EO utiliza un conjunto llamado \textit{pool de equilibrio}, que incluye cinco soluciones candidatas: cuatro corresponden a las mejores soluciones identificadas durante el proceso de optimización y una es la media aritmética de estas cuatro, con el fin de balancear exploración y explotación. Dicho vector se define como:
+
+\begin{equation}
+C_{eq}^{pool} = \{ C_{eq}^{(1)}, C_{eq}^{(2)}, C_{eq}^{(3)}, C_{eq}^{(4)}, C_{eq}^{(ave)} \}
+\end{equation}
+
+En cada iteración, la actualización de cada partícula se realiza mediante una selección aleatoria de estos candidatos.
+
+\subsubsection{Término Exponencial ($F$)}
+
+El término exponencial $F$ cumple un papel fundamental en el equilibrio entre exploración y explotación del algoritmo. Su cálculo es:
+
+\begin{equation}
+F = e^{-\lambda (t - t_0)}
+\end{equation}
+
+donde $\lambda$ es un vector aleatorio entre [0,1], y $t$ varía con el número de iteraciones:
+
+\begin{equation}
+t = \left(1 - \frac{Iter}{Max\_iter}\right)^{a_2\frac{Iter}{Max\_iter}} 
+\end{equation}
+
+Los valores de $a_1$ y $a_2$ controlan la intensidad de exploración y explotación respectivamente, comúnmente definidos como $a_1=2$ y $a_2=1$.
+
+\subsubsection{Tasa de Generación ($G$)}
+
+La tasa de generación $G$ mejora la capacidad de explotación del algoritmo mediante un proceso exponencial de decaimiento de primer orden:
+
+\begin{equation}
+G = G_0 e^{-k(t - t_0)}
+\end{equation}
+
+donde $G_0$ es el valor inicial y $k$ una constante de decaimiento. El valor final de $G$ se ajusta como:
+
+\begin{equation}
+G = G_0 F
+\end{equation}
+
+y se determina con:
+
+\begin{equation}
+G_0 =
+\begin{cases}
+GCP(C_{eq} - C), & \text{si } r_2 < GP \\
+0, & \text{en otro caso}
+\end{cases}
+\end{equation}
+
+donde $r_1$, $r_2$ son números aleatorios en [0,1], $GCP$ controla la probabilidad de que $G$ afecte la actualización, y $GP$ es la probabilidad de generación, definida para equilibrar exploración y explotación.
+
+\subsubsection{Regla de Actualización}
+
+La expresión final para actualizar la concentración es:
+
+\begin{equation}
+C = C_{eq} + (C - C_{eq})F + G(1 - F)
+\end{equation}
+
+El primer término impulsa la convergencia hacia el equilibrio; los términos restantes promueven la búsqueda global y el refinamiento de la solución.
+
+\subsubsection{Mecanismo de Memoria}
+
+El algoritmo EO también incluye un mecanismo de memoria que conserva información de las soluciones previas, mejorando su capacidad de explotación.
+
+\subsubsection{Pseudocódigo}
+
+El pseudocódigo del algoritmo EO se presenta en la Sección correspondiente \parencite{Faramarzi}.
+
+\begin{flushleft}
+1. Inicializar aleatoriamente la población de partículas $C_i$, donde $i = 1, 2, \dots, n$. \\
+2. Asignar un valor grande a las aptitudes de los candidatos de equilibrio. \\
+3. Asignar los parámetros libres: $a_1 = 2$, $a_2 = 1$, $GP = 0.5$. \\
+4. Mientras no se alcance la condición de parada (\textit{Iter} $<$ Max\_iter), hacer: \\
+\hspace*{0.5cm} 4.1 Para cada partícula $C_i$, donde $i = 1$ hasta $n$, hacer: \\
+\hspace*{1cm} 4.1.1 Calcular la aptitud (fitness) de la partícula $i$. \\
+\hspace*{1cm} 4.1.2 Si $fit(C_i) < fit(C_{eq1})$, entonces: \\
+\hspace*{1.5cm} Reemplazar $C_{eq1}$ con $C_i$ y su aptitud correspondiente. \\
+\hspace*{1cm} 4.1.3 Sino, si $fit(C_i) > fit(C_{eq1})$ y $fit(C_i) < fit(C_{eq2})$, entonces: \\
+\hspace*{1.5cm} Reemplazar $C_{eq2}$ con $C_i$ y su aptitud correspondiente. \\
+\hspace*{1cm} 4.1.4 Sino, si $fit(C_i) > fit(C_{eq1})$, $fit(C_i) > fit(C_{eq2})$ y $fit(C_i) < fit(C_{eq3})$, entonces: \\
+\hspace*{1.5cm} Reemplazar $C_{eq3}$ con $C_i$ y su aptitud correspondiente. \\
+\hspace*{1cm} 4.1.5 Sino, si $fit(C_i) > fit(C_{eq1})$, $fit(C_i) > fit(C_{eq2})$, $fit(C_i) > fit(C_{eq3})$ y $fit(C_i) < fit(C_{eq4})$, entonces: \\
+\hspace*{1.5cm} Reemplazar $C_{eq4}$ con $C_i$ y su aptitud correspondiente. \\
+\hspace*{0.5cm} Fin Para. \\
+\hspace*{0.5cm} 4.2 Calcular $C_{ave} = \frac{C_{eq1} + C_{eq2} + C_{eq3} + C_{eq4}}{4}$. \\
+\hspace*{0.5cm} 4.3 Construir el \textit{pool} de equilibrio: \\
+\hspace*{1cm} $C_{eq}^{pool} = \{ C_{eq1}, C_{eq2}, C_{eq3}, C_{eq4}, C_{ave} \}$. \\
+\hspace*{0.5cm} 4.4 Realizar el mecanismo de memoria si \textit{Iter} $>$ 1. \\
+\hspace*{0.5cm} 4.5 Asignar $t$ utilizando la Ecuación (3.15). \\
+\hspace*{0.5cm} 4.6 Para cada partícula $C_i$, donde $i = 1$ hasta $n$, hacer: \\
+\hspace*{1cm} 4.6.1 Seleccionar aleatoriamente un candidato del \textit{pool} de equilibrio. \\
+\hspace*{1cm} 4.6.2 Generar vectores aleatorios $\lambda_E$ y $r_E$ usando la Ecuación (10). \\
+\hspace*{1cm} 4.6.3 Calcular $F_E$, $GCP$, $G_E^0$ y $G_E$ usando las Ecuaciones (10), (14), (13) y (12), respectivamente. \\
+\hspace*{1cm} 4.6.4 Actualizar las concentraciones $C_i$ usando la Ecuación (15). \\
+\hspace*{0.5cm} Fin Para. \\
+\hspace*{0.5cm} 4.7 Incrementar $Iter$. \\
+4. Fin Mientras. \\
+\end{flushleft}
+
+
+
+
+\subsubsection{Aplicación de Metaheurísticas en la Optimización de CNN}
+La aplicación de metaheurísticas en la optimización de CNN consiste en utilizar estos algoritmos para ajustar automáticamente los hiperparámetros y/o la arquitectura de la red, con el objetivo de mejorar la precisión y eficiencia en tareas de clasificación de imágenes. Diversos estudios han demostrado que las metaheurísticas pueden superar a los métodos tradicionales en la búsqueda de configuraciones óptimas, logrando modelos más precisos y robustos, aunque a veces con un mayor costo computacional. Estas estrategias incluyen el ajuste de hiperparámetros, el pruning de redes y la optimización multiobjetivo, mostrando casos de éxito en diferentes dominios y conjuntos de datos \cite{purnomo_metaheuristics_2024}
+
+
+\section{Definición de términos}
+
+\begin{itemize}
+    \item \textbf{Hiperparámetros:} Parámetros configurados antes del entrenamiento de un modelo de aprendizaje profundo, como tasa de aprendizaje, tamaño de batch, número de épocas, número de capas y filtros, que afectan directamente el rendimiento y la capacidad de generalización del modelo \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Configuración de arquitectura:} Conjunto de decisiones sobre la estructura de una CNN, incluyendo el número de capas convolucionales, cantidad de filtros y tamaño de kernel, que determinan la capacidad del modelo para extraer y aprender representaciones complejas de los datos \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Número de capas:} Cantidad de capas convolucionales en una CNN, lo que influye en la profundidad del modelo y su habilidad para aprender representaciones de alto nivel \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Número de filtros:} Cantidad de filtros utilizados en cada capa convolucional, determinando la diversidad y riqueza de las características que el modelo puede detectar en una imagen \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Tamaño de kernel:} Dimensión de la matriz utilizada en la operación de convolución, que define el área de la imagen analizada en cada paso de la red y afecta la resolución espacial de las características extraídas \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Parámetros de entrenamiento:} Valores ajustables durante el proceso de aprendizaje de la CNN, como la tasa de aprendizaje, tamaño de batch y número de épocas, que influyen en la velocidad de convergencia y la estabilidad del entrenamiento \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Tasa de aprendizaje:} Valor que controla la magnitud de los ajustes en los pesos del modelo durante el entrenamiento; un valor adecuado es crucial para lograr una convergencia eficiente y evitar inestabilidad o aprendizaje lento \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Tamaño de batch:} Número de muestras procesadas antes de actualizar los parámetros del modelo, afectando la estabilidad y eficiencia del entrenamiento \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Épocas:} Número de veces que el modelo recorre el conjunto de datos de entrenamiento completo, lo que puede mejorar el aprendizaje pero también aumentar el riesgo de sobreajuste si es excesivo \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Desempeño del modelo:} Conjunto de métricas utilizadas para evaluar la calidad de la CNN en la tarea de clasificación de imágenes, como precisión, recall, F1-score y función de pérdida \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Precisión (Accuracy):} Proporción de predicciones correctas realizadas por el modelo en relación con el total de muestras evaluadas, utilizada como métrica principal de desempeño en clasificación \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Recall:} Métrica que mide la capacidad del modelo para identificar correctamente las instancias positivas dentro de un conjunto de datos, relevante en problemas con clases desbalanceadas \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{F1-score:} Promedio armónico entre precisión y recall, útil para evaluar el desempeño del modelo cuando existe un desbalance entre clases \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Pérdida (Loss Function):} Función matemática que mide el error del modelo durante el entrenamiento, cuyo objetivo es minimizarse para mejorar la precisión y generalización del modelo \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Tiempo de entrenamiento:} Duración total del proceso de ajuste de los parámetros del modelo, dependiente de la complejidad de la arquitectura, el tamaño del conjunto de datos y los recursos computacionales disponibles \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{Algoritmos Metaheurísticos:} Métodos de optimización inspirados en procesos naturales o sociales, diseñados para encontrar soluciones aproximadas a problemas complejos donde los métodos exactos no son viables, como la optimización de hiperparámetros en CNN \parencite{oliva_metaheuristics_2021-1}.
+    \item \textbf{F1-score:} Promedio armónico entre precisión y recall, útil para evaluar el desempeño del modelo cuando existe un desbalance entre clases \parencite{oliva_metaheuristics_2021-1}.
+\end{itemize}
